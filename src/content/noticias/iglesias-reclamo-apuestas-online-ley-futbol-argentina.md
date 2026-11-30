@@ -9,7 +9,7 @@ section: Sociedad
 scope: nacional
 slug: "iglesias-reclamo-apuestas-online-ley-futbol-argentina"
 author: Redacción QSK Noticias
-status: draft
+status: published
 publishedAt: "2026-11-29"
 sources:
 - name: Conferencia Episcopal Argentina
