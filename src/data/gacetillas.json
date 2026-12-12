@@ -1,7 +1,47 @@
 [
   {
+    "titulo": "Kicillof encabezó el acto de egreso de 2.600 oficiales de la Policía provincial",
+    "descripcion": "El gobernador presidió la ceremonia de graduación de 2.600 oficiales de la Policía provincial, en el marco del 205º aniversario de la institución, donde se entregaron reconocimientos al personal.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_234.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_encabez%C3%B3_el_acto_de_egreso_de_2600_oficiales_de_la_polic%C3%ADa",
+    "fecha": null,
+    "volanta": "INSTITUTO VUCETICH",
+    "fuente": "gba",
+    "slug": "kicillof-encabezo-el-acto-de-egreso-de-2600-oficiales-de-la-policia-provincial"
+  },
+  {
+    "titulo": "Kicillof encabezó una clase magistral de Economía Política",
+    "descripcion": "El gobernador dictó una clase magistral en el marco de la Maestría en Economía Política de la institución.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB1142%20%282%29.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_encabez%C3%B3_una_clase_magistral_de_econom%C3%ADa_pol%C3%ADtica",
+    "fecha": null,
+    "volanta": "FLACSO",
+    "fuente": "gba",
+    "slug": "kicillof-encabezo-una-clase-magistral-de-economia-politica"
+  },
+  {
+    "titulo": "Más de 500 agentes municipales participaron de las capacitaciones en comunicación en 2026",
+    "descripcion": "Con el cierre de las propuestas virtuales y presenciales, se cerró un año de formación continua destinada a fortalecer las capacidades técnicas de los equipos de comunicación de los 135 distritos bonaerenses.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/WhatsApp%20Image%202026-12-09%20at%2016.10.39.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/m%C3%A1s_de_500_agentes_municipales_participaron_de_las_capacitaciones_en",
+    "fecha": null,
+    "volanta": "FORMACIÓN",
+    "fuente": "gba",
+    "slug": "mas-de-500-agentes-municipales-participaron-de-las-capacitaciones-en-comunicacion-en-2026"
+  },
+  {
+    "titulo": "Kicillof participó de la inauguración del camping de SATSAID",
+    "descripcion": "En la inauguración del camping de SATSAID se descubrieron dos esculturas en homenaje a los excombatientes de Malvinas y a los 30.000 desaparecidos durante la última dictadura cívico-militar.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_233.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_particip%C3%B3_de_la_inauguraci%C3%B3n_del_camping_de_satsaid",
+    "fecha": null,
+    "volanta": "LA PLATA",
+    "fuente": "gba",
+    "slug": "kicillof-participo-de-la-inauguracion-del-camping-de-satsaid"
+  },
+  {
     "titulo": "Kicillof asistió a un acto de reconocimiento a Lula da Silva y se reunió con el presidente Yamandú Orsi",
-    "descripcion": "El gobernador bonaerense acompañó la distinción a Lula da Silva en Montevideo, en un acto de reconocimiento a su compromiso con la unidad latinoamericana.",
+    "descripcion": "En el marco del reconocimiento al mandatario brasileño por su compromiso con la unidad latinoamericana, el gobernador bonaerense acompañó la distinción en la Intendencia de Montevideo.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK_Lula1.jpg",
     "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_asisti%C3%B3_un_acto_de_reconocimiento_lula_da_silva_y_se_reuni%C3%B3",
     "fecha": null,
@@ -11,7 +51,7 @@
   },
   {
     "titulo": "Kicillof y Bianco encabezaron el cierre del 4° Encuentro provincial del Programa Puentes",
-    "descripcion": "El encuentro provincial cerró con la presencia de Kicillof y Bianco. Asimismo, se lanzó oficialmente Puentes Digital, una iniciativa para garantizar el acceso a internet y computadoras en los establecimientos de la Red Bonaerense de Centros Universitarios.",
+    "descripcion": "Además se lanzó oficialmente Puentes Digital, programa destinado a promover el acceso a internet y computadoras en los establecimientos de la Red Bonaerense de Centros Universitarios.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/puentes%204.jpg",
     "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_bianco_encabezaron_el_cierre_del_4%C2%B0_encuentro_provincial",
     "fecha": null,
@@ -21,7 +61,7 @@
   },
   {
     "titulo": "La Provincia fue designada como la Capital Mundial de la Salud Mental 2026-2029",
-    "descripcion": "La Federación Mundial de Salud Mental designó a la Provincia como Capital Mundial de la Salud Mental 2026-2029, en reconocimiento al modelo de atención impulsado por el Gobierno bonaerense.",
+    "descripcion": "El reconocimiento de la Federación Mundial de Salud Mental reconoce el proceso de transformación del modelo de atención impulsado por el Gobierno bonaerense.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_232.jpg",
     "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_fue_designada_como_la_capital_mundial_de_la_salud",
     "fecha": null,
@@ -31,7 +71,7 @@
   },
   {
     "titulo": "Kicillof se reunió con representantes de distintos sectores productivos",
-    "descripcion": "El Gobernador se reunió con referentes gremiales en la sede de la CGT regional.",
+    "descripcion": "Además, el Gobernador encabezó un encuentro con referentes gremiales en la sede de la CGT regional.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20SANTA%20FE.jpg",
     "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_se_reuni%C3%B3_con_representantes_de_distintos_sectores_1",
     "fecha": null,
@@ -41,7 +81,7 @@
   },
   {
     "titulo": "Kicillof suscribió convenios de cooperación en la provincia de Santa Fe",
-    "descripcion": "El gobernador firmó convenios de cooperación con el presidente provisional del Senado, Felipe Michlig, y el intendente de Reconquista, Enrique Vallejos.",
+    "descripcion": "El Gobernador firmó acuerdos con el presidente provisional del Senado, Felipe Michlig, y el intendente de Reconquista, Enrique Vallejos.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_5AB3420.jpg.jpeg",
     "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_suscribi%C3%B3_convenios_de_cooperaci%C3%B3n_en_la_provincia_de_santa",
     "fecha": null,
@@ -51,7 +91,7 @@
   },
   {
     "titulo": "Kicillof y Alak presentaron la 3° etapa del Plan Integral de Seguridad Municipal",
-    "descripcion": "El programa incluye 1.200 cámaras, 2.400 dispositivos de videovigilancia, más de 500 km de fibra óptica, drones, un anillo digital de lectura de patentes y la creación del Grupo Especial de Prevención.",
+    "descripcion": "El programa incorpora 1.200 cámaras nuevas, 2.400 dispositivos de videovigilancia, más de 500 km de fibra óptica, drones, un anillo digital de lectura de patentes y la formación del Grupo Especial de Prevención (GEP)",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/COM.jpg",
     "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_alak_presentaron_la_3%C2%B0_etapa_del_plan_integral_de",
     "fecha": null,
@@ -61,7 +101,7 @@
   },
   {
     "titulo": "Kicillof entregó 156 viviendas a familias de Ensenada",
-    "descripcion": "Las obras fueron reactivadas por la Provincia y el municipio tras haber sido abandonadas por el Gobierno nacional, a pesar de contar con un 60% de avance.",
+    "descripcion": "Las obras fueron reactivadas por la Provincia y el municipio luego de haber sido abandonadas por el Gobierno nacional pese a contar con un 60% de avance.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_231.jpg",
     "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_156_viviendas_familias_de_ensenada",
     "fecha": null,
@@ -80,138 +120,138 @@
     "slug": "kicillof-se-reunio-con-intendentes-y-entrego-equipamiento-para-fortalecer-la-respuesta-ante-el-fenomeno-de-el-nino"
   },
   {
-    "titulo": "Finalizó la segunda edición del curso \"Gestión en Comunicación de Riesgos\"",
-    "descripcion": "De la propuesta participaron 22 municipios bonaerenses, 19 provincias argentinas y dos países, en un espacio de formación e intercambio sobre el rol de la comunicación en la gestión del riesgo",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Foto_curso_riesgo.jfif_.jpeg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/finaliz%C3%B3_la_segunda_edici%C3%B3n_del_curso_gesti%C3%B3n_en_comunicaci%C3%B3n_de",
-    "fecha": null,
-    "volanta": "COMUNICACIÓN",
-    "fuente": "gba",
-    "slug": "finalizo-la-segunda-edicion-del-curso-gestion-en-comunicacion-de-riesgos"
+    "titulo": "SE DESARROLLARÁ UNA NUEVA JORNADA DE AUTOCUIDADO “LANÚS SE PREPARA” EN EL PARQUE CENTRAL LAS COLONIAS",
+    "descripcion": "El municipio de Lanús organizará una jornada de autocuidado sobre riesgos climáticos este sábado 12 de diciembre, de 15 a 18, en el Anfiteatro Natural del Parque Central Las Colonias. La actividad estará a cargo de los Bomberos Voluntarios de Lanús.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-11-at-41143-pm-qymMd.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4729-se-desarrollara-una-nueva-jornada-de-autocuidado-lanus-se-prepara-en-el-parque-central-las-colonias",
+    "fecha": "2026-12-11",
+    "volanta": "Espacios y Servicios Públicos",
+    "fuente": "lanus",
+    "slug": "se-desarrollara-una-nueva-jornada-de-autocuidado-lanus-se-prepara-en-el-parque-central-las-colonias"
   },
   {
-    "titulo": "Kicillof y Alak inauguraron el nuevo Centro de Atención de Salud Municipal",
-    "descripcion": "Además, las autoridades encabezaron un acto por la celebración del 75° aniversario de la República de los Niños.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_DAE5109%20~2.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_alak_inauguraron_el_nuevo_centro_de_atenci%C3%B3n_de_salud",
-    "fecha": null,
-    "volanta": "LA PLATA",
-    "fuente": "gba",
-    "slug": "kicillof-y-alak-inauguraron-el-nuevo-centro-de-atencion-de-salud-municipal-2"
-  },
-  {
-    "titulo": "Kicillof entregó 120 viviendas a familias de Tres Arroyos",
-    "descripcion": "Además, el Gobernador inauguró un nuevo SUM de la Comunidad y otorgó netbooks a estudiantes secundarios del distrito.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20VIVIENDA.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_120_viviendas_familias_de_tres_arroyos",
-    "fecha": null,
-    "volanta": "HÁBITAT",
-    "fuente": "gba",
-    "slug": "kicillof-entrego-120-viviendas-a-familias-de-tres-arroyos"
-  },
-  {
-    "titulo": "Kicillof inauguró el nuevo Parque Solar de Pehuen Có",
-    "descripcion": "Además, el Gobernador puso en funcionamiento un SUM de la comunidad para el desarrollo de talleres y actividades culturales.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_AK%20PANEL%20SOLAR.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_el_nuevo_parque_solar_de_pehuen_c%C3%B3",
-    "fecha": null,
-    "volanta": "CORONEL ROSALES",
-    "fuente": "gba",
-    "slug": "kicillof-inauguro-el-nuevo-parque-solar-de-pehuen-co"
-  },
-  {
-    "titulo": "SE VIENE UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
-    "descripcion": "El municipio de Lanús realizará el Paseo de Compras 25 de Mayo los días 7, 9 y 11 de diciembre en el barrio de Lanús Oeste.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5150180334032235971-rgdhL.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4715-se-viene-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
-    "fecha": "2026-12-05",
+    "titulo": "SE LLEVA A CABO UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
+    "descripcion": "El municipio de Lanús anunció que la Feria de Artesanías, Paseos de Compras y puestos gastronómicos se desarrollarán del 11 al 13 de diciembre en distintos puntos del distrito. La edición contará con actividades en plazas de Lanús Este, Lanús Oeste y Remedios de Escalada, con horarios que varían según el lugar.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-11-at-105001-yRo2O.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4728-se-lleva-a-cabo-una-nueva-edicion-de-la-feria-de-artesanias",
+    "fecha": "2026-12-11",
     "volanta": "Control Comunal",
     "fuente": "lanus",
-    "slug": "se-viene-una-nueva-edicion-del-paseo-de-compras-25-de-mayo"
+    "slug": "se-lleva-a-cabo-una-nueva-edicion-de-la-feria-de-artesanias"
   },
   {
-    "titulo": "JULIÁN ÁLVAREZ ENTREGÓ UN SUBSIDIO A LOS BOMBEROS VOLUNTARIOS DE LANÚS Y DE LANÚS OESTE",
-    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó la entrega de un subsidio a los Bomberos Voluntarios de Lanús y Lanús Oeste destinado a reforzar su equipamiento e infraestructura para mejorar su respuesta ante las emergencias en el distrito.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste-r0mZo.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4714-julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste",
-    "fecha": "2026-12-04",
-    "volanta": "Institucional",
+    "titulo": "SE HARÁN NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL \"HECHO EN LANÚS\"",
+    "descripcion": "El municipio de Lanús confirmó la realización de dos jornadas de la feria de la Economía Social “Hecho en Lanús” este fin de semana, en las plazas Sarmiento y Villa Obrera.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus-0gU7z.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4727-se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
+    "fecha": "2026-12-10",
+    "volanta": "Control Comunal",
     "fuente": "lanus",
-    "slug": "julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste"
+    "slug": "se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
   },
   {
-    "titulo": "SE REALIZARÁ UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
-    "descripcion": "El municipio de Lanús anunció la realización de la tradicional feria de artesanías, gastronomía y compras para este fin de semana, con el objetivo de apoyar a los emprendedores locales y ofrecer productos a precios accesibles.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-03-at-155352-mNlgD.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4713-se-realizara-una-nueva-edicion-de-la-feria-de-artesanias",
-    "fecha": "2026-12-03",
-    "volanta": null,
+    "titulo": "CONTINÚAN LOS TRABAJOS DE REPOTENCIACIÓN DE LUMINARIAS EN GERLI",
+    "descripcion": "El municipio de Lanús continúa con la repotenciación de luminarias en la avenida Teodoro Sánchez de Bustamante, entre Gral. Deheza y Cnel. Martín Paulino Lacarra. La obra busca mejorar la iluminación con tecnología LED y aumentar la seguridad nocturna para los vecinos.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli-N1UnC.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4726-continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli",
+    "fecha": "2026-12-10",
+    "volanta": "Espacios y Servicios Públicos",
     "fuente": "lanus",
-    "slug": "se-realizara-una-nueva-edicion-de-la-feria-de-artesanias"
+    "slug": "continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli"
   },
   {
-    "titulo": "SE LLEVARÁN ADELANTE NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL “HECHO EN LANÚS”",
-    "descripcion": "El municipio de Lanús confirmó la realización de nuevas ediciones de la feria “Hecho en Lanús” este fin de semana. Las actividades se llevarán a cabo el sábado 5 y domingo 6 de noviembre, en el Centro Cultural Leonardo Favio y en la plaza Villa Obrera. Las vecinas y vecinos podrán visitar los puestos de emprendedores locales para realizar compras para la Navidad.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-03-at-144607-g6vs4.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4712-se-llevaran-adelante-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
-    "fecha": "2026-12-03",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "se-llevaran-adelante-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
-  },
-  {
-    "titulo": "SE INAUGURARON LAS OBRAS DE PUESTA EN VALOR DE LA PLAZA SAN JOSÉ OBRERO",
-    "descripcion": "El municipio de Lanús inauguró las obras de recuperación de la Plaza San José Obrero, ubicada en el barrio de Lanús Oeste, entre Ucrania, Grecia, Balbín y San Vladimiro. La iniciativa busca mejorar el espacio público para que la comunidad pueda disfrutarlo con mejores condiciones.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/inauguracion-1-vy9Li.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4711-se-inauguraron-las-obras-de-puesta-en-valor-de-la-plaza-san-jose-obrero",
-    "fecha": "2026-12-03",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "se-inauguraron-las-obras-de-puesta-en-valor-de-la-plaza-san-jose-obrero"
-  },
-  {
-    "titulo": "ABRIÓ LA PREINSCRIPCIÓN PARA LA COLONIA DE VERANO 2027",
-    "descripcion": "El municipio de Lanús habilitó la preinscripción para la Colonia de Verano 2027, dirigida a niños y niñas de 6 a 12 años. La propuesta se desarrollará quincenalmente en enero en tres sedes de Remedios de Escalada. Para participar, se debe completar el formulario online y luego acudir presencialmente al Parque Central Las Colonias hasta el 21 de diciembre con la ficha de autorización y las fotocopias del DNI.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/colonia-de-veranooo-yKeks.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4710-abrio-la-preinscripcion-para-la-colonia-de-verano-2027",
-    "fecha": "2026-12-02",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "abrio-la-preinscripcion-para-la-colonia-de-verano-2027"
-  },
-  {
-    "titulo": "SIGUEN LAS OBRAS DEL PLAN DE PAVIMENTACIÓN EN VILLA CARAZA",
-    "descripcion": "El municipio de Lanús avanza con el Plan de Pavimentación 2024-2027, financiado íntegramente con fondos propios, para mejorar la circulación vehicular, la seguridad vial y la calidad de vida en los barrios del distrito.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-173124-1-hqtx6.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4709-siguen-las-obras-del-plan-de-pavimentacion-en-villa-caraza",
-    "fecha": "2026-12-01",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "siguen-las-obras-del-plan-de-pavimentacion-en-villa-caraza"
-  },
-  {
-    "titulo": "SE DESARROLLARÁ UNA NUEVA EDICIÓN DEL OPERATIVO TERRITORIAL “LANÚS TU GOBIERNO” EN LANÚS OESTE",
-    "descripcion": "El municipio de Lanús llevará adelante el operativo territorial “Lanús Tu Gobierno” este viernes 4 de diciembre, de 9 a 13, en la Estación Villa Caraza. La actividad tiene como fin brindar asesoramiento, información sobre políticas públicas y gestión de trámites en cercanía a los vecinos.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-150432-FFVW1.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4708-se-desarrollara-una-nueva-edicion-del-operativo-territorial-lanus-tu-gobierno-en-lanus-oeste",
-    "fecha": "2026-12-01",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "se-desarrollara-una-nueva-edicion-del-operativo-territorial-lanus-tu-gobierno-en-lanus-oeste"
-  },
-  {
-    "titulo": "SE LLEVARÁ A CABO UNA NUEVA JORNADA DEL PROGRAMA “TARDES DE VACUNACIÓN” EN REMEDIOS DE ESCALADA",
-    "descripcion": "El gobierno de Lanús programó este viernes 4 de diciembre, de 17 a 20, una jornada de vacunación en el Parque Central Las Colonias, en Remedios de Escalada.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-132638-mq0Y9.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4707-se-llevara-a-cabo-una-nueva-jornada-del-programa-tardes-de-vacunacion-en-remedios-de-escalada",
-    "fecha": "2026-12-01",
+    "titulo": "LLEGA UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
+    "descripcion": "El municipio de Lanús habilitará nuevos turnos presenciales para la castración gratuita de mascotas en la sede NIDO Jardín, ubicada en José María Moreno 3864, el viernes 11 de diciembre desde las 9.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-10-at-113418-1DxjL.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4725-llega-una-nueva-edicion-del-punto-de-castracion-itinerante",
+    "fecha": "2026-12-10",
     "volanta": "Salud",
     "fuente": "lanus",
-    "slug": "se-llevara-a-cabo-una-nueva-jornada-del-programa-tardes-de-vacunacion-en-remedios-de-escalada"
+    "slug": "llega-una-nueva-edicion-del-punto-de-castracion-itinerante"
+  },
+  {
+    "titulo": "SIGUEN LOS TRABAJOS DE RENOVACIÓN DE LOS ESPACIOS PÚBLICOS EN LANÚS ESTE",
+    "descripcion": "El municipio de Lanús prosigue con la renovación de espacios públicos en distintos barrios para que la población pueda disfrutar de equipamiento moderno y en buenas condiciones.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/siguen-los-trabajos-de-renovacion-de-los-espacios-publicos-en-lanus-este-1-uLbiQ.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4724-siguen-los-trabajos-de-renovacion-de-los-espacios-publicos-en-lanus-este",
+    "fecha": "2026-12-09",
+    "volanta": "Obras Públicas",
+    "fuente": "lanus",
+    "slug": "siguen-los-trabajos-de-renovacion-de-los-espacios-publicos-en-lanus-este"
+  },
+  {
+    "titulo": "LLEGA UNA NUEVA JORNADA DEL PROGRAMA “TARDES DE VACUNACIÓN” A VALENTÍN ALSINA",
+    "descripcion": "El municipio de Lanús habilitará este viernes, de 17 a 20, una jornada de vacunación en el Parque San Martín de Valentín Alsina.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-09-at-100724-TK0TE.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4723-llega-una-nueva-jornada-del-programa-tardes-de-vacunacion-a-valentin-alsina",
+    "fecha": "2026-12-09",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "llega-una-nueva-jornada-del-programa-tardes-de-vacunacion-a-valentin-alsina"
+  },
+  {
+    "titulo": "SE LLEVARÁ A CABO UNA NUEVA EDICIÓN DEL OPERATIVO “LANÚS TU GOBIERNO” EN LANÚS ESTE",
+    "descripcion": "El municipio de Lanús confirmó que este viernes 11 de diciembre se realizará una nueva edición del operativo territorial “Lanús Tu Gobierno” en General Pico y Pitágoras, en Lanús Este. La actividad, que se desarrollará de 9 a 13, permitirá a los vecinos acceder a asesorías y gestiones municipales en el barrio.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-08-at-42217-pm-bh4xI.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4722-se-llevara-a-cabo-una-nueva-edicion-del-operativo-lanus-tu-gobierno-en-lanus-este",
+    "fecha": "2026-12-08",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-llevara-a-cabo-una-nueva-edicion-del-operativo-lanus-tu-gobierno-en-lanus-este"
+  },
+  {
+    "titulo": "EL COLECTIVO SANITARIO LLEGA A MONTE CHINGOLO",
+    "descripcion": "El Colectivo Sanitario estará en Monte Chingolo este miércoles 9, jueves 10 y viernes 11, de 10 a 14, en la plaza Cavia. La propuesta ofrece controles preventivos y prestaciones médicas gratuitas.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-08-at-23814-pm-vRmOi.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4721-el-colectivo-sanitario-llega-a-monte-chingolo",
+    "fecha": "2026-12-08",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "el-colectivo-sanitario-llega-a-monte-chingolo"
+  },
+  {
+    "titulo": "En el Día de los Derechos Humanos, Magdalena Sierra participó del “Encuentro de Soberanía y Género” en el Museo Malvinas",
+    "descripcion": "Magdalena Sierra participó en el Museo Malvinas de un encuentro sobre soberanía y género, donde se debatieron ideas y se trabajó en conjunto.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-15.57.22-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/en-el-dia-de-los-derechos-humanos-magdalena-sierra-participo-del-encuentro-de-soberania-y-genero-en-el-museo-malvinas/",
+    "fecha": "2026-12-10",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "en-el-dia-de-los-derechos-humanos-magdalena-sierra-participo-del-encuentro-de-soberania-y-genero-en-el-museo-malvinas"
+  },
+  {
+    "titulo": "Más de 25 mil personas ya visitaron el Parque Navideño de Avellaneda",
+    "descripcion": "Este fin de semana se suma la Fiesta Nacional del Pan Dulce, con gastronomía, sorteos y recitales en vivo.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-20.55.45-3-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda/",
+    "fecha": "2026-12-10",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda"
+  },
+  {
+    "titulo": "Gran convocatoria en la “Batukada 2026” en el Parque Domínico",
+    "descripcion": "Los egresados festejaron el fin de ciclo con shows de DJ Tao, Matt Sebastián y Ventu.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-17.36.06-1-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/gran-convocatoria-en-la-batukada-2026-en-el-parque-dominico/",
+    "fecha": "2026-12-10",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "gran-convocatoria-en-la-batukada-2026-en-el-parque-dominico"
+  },
+  {
+    "titulo": "Magdalena Sierra inauguró el Parque Navideño",
+    "descripcion": "Ubicado en Güemes 700, el Parque Navideño estará abierto de lunes a viernes de 16 a 21 hs y sábados, domingos y feriados de 14 a 21 hs. El lunes 7 y martes 8 operará en horario de feriado. La entrada es libre y gratuita.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/33040/",
+    "fecha": "2026-12-05",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-inauguro-el-parque-navideno-de-avellaneda"
   },
   {
     "titulo": "La intendenta Sierra encabezó la Gala de premiación «Avellaneda Deportiva 2026»",
-    "descripcion": "En su tercera edición, la intendenta Sierra presidió la entrega de premios de «Avellaneda Deportiva 2026», donde el skater Juan Pablo Mateos se quedó con el galardón.",
+    "descripcion": "En su tercera edición, el “Avellaneda de oro” se lo llevó el skater Juan Pablo Mateos.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-2-350x240.jpg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/la-intendenta-sierra-encabezo-la-gala-de-premiacion-avellaneda-deportiva-2026/",
     "fecha": "2026-12-04",
@@ -221,7 +261,7 @@
   },
   {
     "titulo": "Magdalena Sierra entregó 640 diplomas a egresados y egresadas de FinEs",
-    "descripcion": "A través del programa “Avellaneda Conectada”, los estudiantes recibieron netbooks.",
+    "descripcion": "Además, a través del programa “Avellaneda Conectada”, las y los estudiantes recibieron netbooks.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-3-350x240.jpg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines/",
     "fecha": "2026-12-03",
@@ -231,7 +271,7 @@
   },
   {
     "titulo": "UNICEF reconoció a Avellaneda por su trabajo en políticas públicas de infancias y adolescencias",
-    "descripcion": "UNICEF destacó el compromiso de Avellaneda con la niñez durante una jornada donde participaron 100 municipios de la Provincia de Buenos Aires.",
+    "descripcion": "Fue durante una jornada donde se destacó el compromiso con la niñez de 100 municipios de la Provincia de Buenos Aires.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-2-350x240.jpg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/unicef-reconocio-a-avellaneda-por-su-trabajo-en-politicas-publicas-de-infancias-y-adolescencias/",
     "fecha": "2026-12-03",
@@ -241,7 +281,7 @@
   },
   {
     "titulo": "Se inaugura el Parque Navideño de Avellaneda",
-    "descripcion": "El sábado 5 se encenderá el árbol en el Parque La Estación y la muestra se extenderá hasta el 23 de diciembre. El 12 y 13 se realizará la Fiesta Nacional del Pan Dulce. La entrada será libre y gratuita.",
+    "descripcion": "El sábado 5 será el encendido del árbol en el Parque La Estación y la expo temática se extenderá hasta el 23 de diciembre. El sábado 12 y domingo 13, se sumará la “Fiesta Nacional del Pan Dulce”. Entrada libre y gratuita.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-1-350x240.jpg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/se-inaugura-el-parque-navideno-de-avellaneda/",
     "fecha": "2026-12-02",
@@ -251,7 +291,7 @@
   },
   {
     "titulo": "Magdalena Sierra presenta el Plan Hídrico 2026-2027 por los barrios de la ciudad",
-    "descripcion": "La jefa comunal presentó el Plan Hídrico 2026-2027 para los barrios de la ciudad y detalló las medidas que se tomarán ante la llegada de \"El Niño\".",
+    "descripcion": "Ante la comunidad, la jefa comunal detalla cómo se prepara la gestión frente al fenómeno climático de “El Niño”.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-17.55.17-8-350x240.jpeg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-presenta-el-plan-hidrico-2026-2027-por-los-barrios-de-la-ciudad/",
     "fecha": "2026-12-01",
@@ -261,7 +301,7 @@
   },
   {
     "titulo": "Más de 1500 inscriptos en el plan de viviendas “Tu casa, tu futuro” de Avellaneda",
-    "descripcion": "El plan de viviendas “Tu casa, tu futuro” de Avellaneda suma más de 1500 inscriptos para 326 unidades en cuatro edificios, con un 35,4 % de los interesados del sector privado.",
+    "descripcion": "La mayor parte del total de registrados para las 326 viviendas, distribuidas en cuatro edificios, pertenece al sector privado (35,4 %).",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-350x240.jpg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-1500-inscriptos-en-el-plan-de-viviendas-tu-casa-tu-futuro-de-avellaneda/",
     "fecha": "2026-12-01",
@@ -290,6 +330,166 @@
     "slug": "magdalena-sierra-lanzo-el-plan-de-viviendas-tu-casa-tu-futuro-en-avellaneda"
   },
   {
+    "titulo": "EL JAGÜEL: CONTINÚAN LAS OBRAS DE BACHEO",
+    "descripcion": "El Municipio de Esteban Echeverría continuó con tareas de bacheo en El Jagüel, específicamente sobre la calle Yapeyú entre Edison y 12 de Octubre. Se aplicó asfalto caliente para recomponer la calzada y mejorar la circulación, dentro del plan integral de mantenimiento vial del distrito.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/el-jaguel-continuan-las-obras-de-bacheo/",
+    "fecha": "2026-12-11",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "el-jaguel-continuan-las-obras-de-bacheo"
+  },
+  {
+    "titulo": "CONTINÚAN LOS TRABAJOS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
+    "descripcion": "El municipio de Esteban Echeverría continúa con las fumigaciones para prevenir el dengue en distintos barrios y recomienda a la población mantener los espacios libres de agua. Los operativos son gratuitos y a cargo de personal autorizado.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/continuan-los-trabajos-de-fumigacion-en-esteban-echeverria-5/",
+    "fecha": "2026-12-11",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "continuan-los-trabajos-de-fumigacion-en-esteban-echeverria"
+  },
+  {
+    "titulo": "FERNANDO GRAY ENTREGÓ 74 NOTEBOOKS DEL PROGRAMA CONECTAR IGUALDAD DE LA PROVINCIA DE BUENOS AIRES A EGRESADAS Y EGRESADOS DE EDUCACIÓN ESPECIAL ESTATAL",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, entregó 74 notebooks del Programa Conectar Igualdad a egresados y egresadas de establecimientos de Educación Especial del distrito durante un acto en el Polo Judicial de Monte Grande.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-74-notebooks-del-programa-conectar-igualdad-de-la-provincia-de-buenos-aires-a-egresadas-y-egresados-de-educacion-especial-estatal/",
+    "fecha": "2026-12-10",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-entrego-74-notebooks-del-programa-conectar-igualdad-de-la-provincia-de-buenos-aires-a-egresadas-y-egresados-de-educacion-especial-estatal"
+  },
+  {
+    "titulo": "MONTE GRANDE SUR: EL MUNICIPIO CONTINÚA CON LAS OBRAS DE BACHEO",
+    "descripcion": "El Municipio de Esteban Echeverría continúa con el mantenimiento vial en Monte Grande Sur, donde cuadrillas trabajaron en la intersección de calles Las Heras y Luján. Las tareas consistieron en reparar el pavimento con asfalto caliente como parte del plan integral de mantenimiento que abarca bacheo y repavimentación en todo el distrito.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/monte-grande-sur-el-municipio-continua-con-las-obras-de-bacheo/",
+    "fecha": "2026-12-10",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "monte-grande-sur-el-municipio-continua-con-las-obras-de-bacheo"
+  },
+  {
+    "titulo": "FERNANDO GRAY PARTICIPÓ DEL ALMUERZO DE FIN DE AÑO DEL CENTRO DE ALMACENEROS DE ESTEBAN ECHEVERRÍA",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, asistió al cierre de año del Centro de Almaceneros Minoristas, Autoservicios y Afines. En el encuentro, el mandatario compartió un almuerzo con los dirigentes Marcelo Andrade, Juan Carlos Tronchín y funcionarios de la comuna, además de entregar un subsidio para la renovación de la sede de la entidad.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-participo-del-almuerzo-de-fin-de-ano-del-centro-de-almaceneros-de-esteban-echeverria/",
+    "fecha": "2026-12-09",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-participo-del-almuerzo-de-fin-de-ano-del-centro-de-almaceneros-de-esteban-echeverria"
+  },
+  {
+    "titulo": "PROGRAMA OFTALMOLÓGICO ECHEverRÍA: EL MUNICIPIO ENTREGÓ 4.068 PARES DE LENTES EN 2026",
+    "descripcion": "El Municipio de Esteban Echeverría finalizó el año entregando 279 pares de lentes a estudiantes de dos instituciones de Monte Grande Sur, completando el total de 4.068 otorgados en 2026.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/programa-oftalmologico-echeverria-el-municipio-entrego-4-068-pares-de-lentes-en-2026/",
+    "fecha": "2026-12-09",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "programa-oftalmologico-echeverria-el-municipio-entrego-4068-pares-de-lentes-en-2026"
+  },
+  {
+    "titulo": "FERNANDO GRAY ASISTIÓ A LA MISA POR EL DÍA DE LA INMACULADA CONCEPCIÓN DE LA VIRGEN MARÍA",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, asistió a la misa por la Inmaculada Concepción en Monte Grande y presenció el encendido de las luces del árbol navideño de la plaza Mitre.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-asistio-a-la-misa-por-el-dia-de-la-inmaculada-concepcion-de-la-virgen-maria-2/",
+    "fecha": "2026-12-09",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-asistio-a-la-misa-por-el-dia-de-la-inmaculada-concepcion-de-la-virgen-maria"
+  },
+  {
+    "titulo": "EL MUNICIPIO AVANZA CON LAS TAREAS DE BACHEO EN MONTE GRANDE SUR",
+    "descripcion": "El Municipio de Esteban Echeverría continuó con el mantenimiento vial en Monte Grande Sur. Trabajadores realizaron bacheo con asfalto caliente en la calle Uruguay, entre Cristóbal Colón y Pedro Farina, para recomponer la calzada y mejorar la circulación.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/el-municipio-avanza-con-las-tareas-de-bacheo-en-monte-grande-sur/",
+    "fecha": "2026-12-08",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "el-municipio-avanza-con-las-tareas-de-bacheo-en-monte-grande-sur"
+  },
+  {
+    "titulo": "FERNANDO GRAY ACOMPAÑÓ A LA COMUNIDAD DE LA IGLESIA EVANGÉLICA MI CASA ASAMBLEA DE DIOS",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, participó de la jornada de fin de año de la iglesia Mi Casa Asamblea de Dios en Monte Grande. El jefe comunal agradeció el trabajo social y espiritual de la institución, que lleva más de 50 años en la zona, y recibió una placa de reconocimiento.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-acompa-a-la-comunidad-de-la-iglesia-evanglica-mi-casa-asamblea-de-dios/",
+    "fecha": "2026-12-08",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-acompano-a-la-comunidad-de-la-iglesia-evangelica-mi-casa-asamblea-de-dios"
+  },
+  {
+    "titulo": "PROGRAMA OFTALMOLÓGICO ECHEverRÍA: CONTROLES VISUALES A ESTUDIANTES DE ESCUELA PRIMARIAS Y SECUNDARIAS DEL DISTRITO",
+    "descripcion": "El Municipio de Esteban Echeverría realizó controles visuales en escuelas públicas de todas las localidades del distrito. Se realizaron exámenes a estudiantes que no pudieron asistir a sus colegios y se identificaron casos que requieren anteojos recetados, los cuales se entregarán en una próxima visita.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/programa-oftalmolgico-echeverra-controles-visuales-a-estudiantes-de-escuela-primarias-y-secundarias-del-distrito/",
+    "fecha": "2026-12-08",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "programa-oftalmologico-echeverria-controles-visuales-a-estudiantes-de-escuela-primarias-y-secundarias-del-distrito"
+  },
+  {
+    "titulo": "Finalizó la segunda edición del curso \"Gestión en Comunicación de Riesgos\"",
+    "descripcion": "De la propuesta participaron 22 municipios bonaerenses, 19 provincias argentinas y dos países, en un espacio de formación e intercambio sobre el rol de la comunicación en la gestión del riesgo",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Foto_curso_riesgo.jfif_.jpeg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/finaliz%C3%B3_la_segunda_edici%C3%B3n_del_curso_gesti%C3%B3n_en_comunicaci%C3%B3n_de",
+    "fecha": null,
+    "volanta": "COMUNICACIÓN",
+    "fuente": "gba",
+    "slug": "finalizo-la-segunda-edicion-del-curso-gestion-en-comunicacion-de-riesgos"
+  },
+  {
+    "titulo": "LLEGA EL FESTIVAL “UNIDOS POR ESCALADA” CON LOS SHOWS DE RÁFAGA, LOS AUTÉNTICOS DECADENTES Y LOS TULIPANES",
+    "descripcion": "El municipio de Lanús confirmó la realización del Festival Solidario “Unidos por Escalada” este sábado 12 de diciembre a partir de las 16 en la plaza Mariano Moreno de Remedios de Escalada. El evento contará con la presencia de Ráfaga, Los Auténticos Decadentes y Los Tulipanes, además de propuestas gastronómicas y sorteos.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/slide-j2Tw2.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4720-llega-el-festival-unidos-por-escalada-con-los-shows-de-rafaga-los-autenticos-decadentes-y-los-tulipanes",
+    "fecha": "2026-12-07",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "llega-el-festival-unidos-por-escalada-con-los-shows-de-rafaga-los-autenticos-decadentes-y-los-tulipanes"
+  },
+  {
+    "titulo": "FERNANDO GRAY ASISTIÓ A LA CELEBRACIÓN DEL 42° ANIVERSARIO DE LA UNIÓN TRADICIONALISTA EL PIAL DE ESTEBAN ECHEVERRÍA",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, asistió a la celebración de los 42 años de la Unión Tradicionalista El Pial. Durante el acto, el jefe comunal entregó un subsidio para obras de refacción y reconoció a integrantes de la institución por su compromiso con la cultura y las tradiciones.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-asisti-a-la-celebracin-del-42-aniversario-de-la-unin-tradicionalista-el-pial-de-esteban-echeverra/",
+    "fecha": "2026-12-07",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-asistio-a-la-celebracion-del-42-aniversario-de-la-union-tradicionalista-el-pial-de-esteban-echeverria"
+  },
+  {
+    "titulo": "EL MUNICIPIO REALIZÓ OPERATIVOS DE SEGURIDAD Y CONTROL VEHICULAR EN EL JAGÜEL",
+    "descripcion": "Los efectivos de Guardia Urbana, Tránsito y la Policía bonaerense realizaron controles de alcoholemia, estupefacientes y documentación en El Jagüel, en el marco de un operativo nocturno. Además de verificar licencias, VTV y seguros, se trabajó en la concientización sobre el uso del casco y el cinturón de seguridad. Como resultado, se secuestraron 12 vehículos por infracciones a la Ley Nacional de Tránsito.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/el-municipio-realiz-operativos-de-seguridad-y-control-vehicular-en-el-jagel/",
+    "fecha": "2026-12-06",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "el-municipio-realizo-operativos-de-seguridad-y-control-vehicular-en-el-jaguel"
+  },
+  {
+    "titulo": "Kicillof y Alak inauguraron el nuevo Centro de Atención de Salud Municipal",
+    "descripcion": "Además, las autoridades encabezaron un acto por la celebración del 75° aniversario de la República de los Niños.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_DAE5109%20~2.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_alak_inauguraron_el_nuevo_centro_de_atenci%C3%B3n_de_salud",
+    "fecha": null,
+    "volanta": "LA PLATA",
+    "fuente": "gba",
+    "slug": "kicillof-y-alak-inauguraron-el-nuevo-centro-de-atencion-de-salud-municipal-2"
+  },
+  {
+    "titulo": "SE LLEVARÁN ADELANTE NUEVAS JORNADAS DE AUTOCUIDADO “LANÚS SE PREPARA”",
+    "descripcion": "El municipio de Lanús programó nuevas jornadas de autocuidado para capacitar a la población sobre cómo prevenir riesgos climáticos y actuar ante emergencias.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-10-29-at-134609-kdc5m-2-cHhFw.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4719-se-llevaran-adelante-nuevas-jornadas-de-autocuidado-lanus-se-prepara",
+    "fecha": "2026-12-07",
+    "volanta": "Espacios y Servicios Públicos",
+    "fuente": "lanus",
+    "slug": "se-llevaran-adelante-nuevas-jornadas-de-autocuidado-lanus-se-prepara"
+  },
+  {
     "titulo": "Comenzó la entrega de medallas y diplomas a las y los egresados de los jardines de infantes municipales",
     "descripcion": "La jefa comunal participó de las ceremonias junto a las familias y las comunidades educativas.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-2-3-350x240.jpg",
@@ -298,6 +498,56 @@
     "volanta": null,
     "fuente": "avellaneda",
     "slug": "comenzo-la-entrega-de-medallas-y-diplomas-a-las-y-los-egresados-de-los-jardines-de-infantes-municipales"
+  },
+  {
+    "titulo": "FERNANDO GRAY RECORRIÓ LA EXPO ESTEBAN ECHEVERRÍA",
+    "descripcion": "El intendente de Esteban Echeverría dialogó con emprendedores en la feria que se realiza en Campo Amat, donde se exponen productos locales y se promocionan a artistas del distrito.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-recorri-la-expo-esteban-echeverra/",
+    "fecha": "2026-12-06",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-recorrio-la-expo-esteban-echeverria"
+  },
+  {
+    "titulo": "Kicillof entregó 120 viviendas a familias de Tres Arroyos",
+    "descripcion": "Además, el Gobernador inauguró un nuevo SUM de la Comunidad y otorgó netbooks a estudiantes secundarios del distrito.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20VIVIENDA.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_120_viviendas_familias_de_tres_arroyos",
+    "fecha": null,
+    "volanta": "HÁBITAT",
+    "fuente": "gba",
+    "slug": "kicillof-entrego-120-viviendas-a-familias-de-tres-arroyos"
+  },
+  {
+    "titulo": "SE BRINDAN IMPORTANTES DESCUENTOS EN EL PAGO DE MULTAS",
+    "descripcion": "El municipio de Lanús habilitó hasta el 31 de enero de 2027 un descuento del 20% en el pago de multas de tránsito para residentes que completaron el curso virtual de Educación Vial.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/lanus-gobierno-brinda-descuentos-en-el-pago-de-multas-5io0i.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4718-se-brindan-importantes-descuentos-en-el-pago-de-multas",
+    "fecha": "2026-12-07",
+    "volanta": "Desarrollo Social",
+    "fuente": "lanus",
+    "slug": "se-brindan-importantes-descuentos-en-el-pago-de-multas"
+  },
+  {
+    "titulo": "NUEVA EDICIÓN DE “PLAZAS SALUDABLES”: CONOCÉ CUÁLES SON LOS PUNTOS ASIGNADOS",
+    "descripcion": "El municipio de Lanús confirmó que del 9 al 11 de diciembre, de 9 a 12, se realizarán nuevas jornadas de “Plazas Saludables” en espacios públicos de la zona oeste. El programa ofrece controles médicos gratuitos, fomenta la actividad física y promueve hábitos saludables.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5129604825053072320-0HtQZ.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4717-nueva-edicion-de-plazas-saludables-conoce-cuales-son-los-puntos-asignados",
+    "fecha": "2026-12-06",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "nueva-edicion-de-plazas-saludables-conoce-cuales-son-los-puntos-asignados"
+  },
+  {
+    "titulo": "LLEGA UNA NUEVA EDICIÓN DEL OPERATIVO ¡AMBIENTE SÍ!",
+    "descripcion": "El municipio de Lanús anunció que del 9 al 12 de diciembre se realizará la nueva edición de \"¡Ambiente Sí!\" en espacios públicos. Las vecinas y vecinos podrán acercar residuos reciclables y retirar semillas. Las postas operarán de miércoles a viernes de 10 a 13 y el sábado de 10 a 17.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5129604825053072331-1-1-Yxk0e.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4716-llega-una-nueva-edicion-del-operativo-ambiente-si",
+    "fecha": "2026-12-06",
+    "volanta": "Ambiente",
+    "fuente": "lanus",
+    "slug": "llega-una-nueva-edicion-del-operativo-ambiente-si"
   },
   {
     "titulo": "Entrega de certificados en el cierre de la capacitación sobre el Protocolo de Actuación ante Derechos Vulnerados",
@@ -320,6 +570,226 @@
     "slug": "axel-kicillof-y-magdalena-sierra-entregaron-55-viviendas-en-avellaneda"
   },
   {
+    "titulo": "CRONOGRAMA DE SERVICIOS DURANTE LOS PRÓXIMOS FERIADOS",
+    "descripcion": "El Municipio de Esteban Echeverría detalló el funcionamiento de servicios durante los feriados del 7 y 8 de diciembre. La recolección de residuos y el cementerio operarán con horarios habituales, mientras que el edificio municipal permanecerá cerrado. En salud, el Hospital Municipal Santamarina y las Unidades Sanitarias N° 6 y 24 brindarán atención las 24 horas, mientras que las N° 3 y 4 lo harán de 8 a 20 horas. El CAV estará disponible de 6 a 22 horas.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/cronograma-de-servicios-durante-los-prximos-feriados-2/",
+    "fecha": "2026-12-06",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "cronograma-de-servicios-durante-los-proximos-feriados-2"
+  },
+  {
+    "titulo": "CON GRAN CONCURRENCIA, FINALIZÓ EL PRIMER DÍA DE EXPO ESTEBAN ECHEVERRÍA",
+    "descripcion": "Cientos de vecinos concurrieron a la Expo Esteban Echeverría en Campo Amat, una feria municipal de emprendimientos que continúa hoy con entrada libre y gratuita. El evento ofrece stands con productos variados y food trucks, además de una grilla de artistas para la segunda jornada.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/con-gran-concurrencia-finaliz-el-primer-da-de-expo-esteban-echeverra/",
+    "fecha": "2026-12-06",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "con-gran-concurrencia-finalizo-el-primer-dia-de-expo-esteban-echeverria"
+  },
+  {
+    "titulo": "Kicillof inauguró el nuevo Parque Solar de Pehuen Có",
+    "descripcion": "Además, el Gobernador puso en funcionamiento un SUM de la comunidad para el desarrollo de talleres y actividades culturales.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_AK%20PANEL%20SOLAR.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_el_nuevo_parque_solar_de_pehuen_c%C3%B3",
+    "fecha": null,
+    "volanta": "CORONEL ROSALES",
+    "fuente": "gba",
+    "slug": "kicillof-inauguro-el-nuevo-parque-solar-de-pehuen-co"
+  },
+  {
+    "titulo": "SE VIENE UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
+    "descripcion": "Lanús Gobierno llevará adelante este lunes 7, miércoles 9 y viernes 11 de diciembre, de 13:30 a 16:30, una nueva edición del Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5150180334032235971-rgdhL.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4715-se-viene-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
+    "fecha": "2026-12-05",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-viene-una-nueva-edicion-del-paseo-de-compras-25-de-mayo"
+  },
+  {
+    "titulo": "JULIÁN ÁLVAREZ ENTREGÓ UN SUBSIDIO A LOS BOMBEROS VOLUNTARIOS DE LANÚS Y DE LANÚS OESTE",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó la entrega de un subsidio a los Bomberos Voluntarios de Lanús y Lanús Oeste que está destinado a fortalecer su equipamiento e infraestructura, con el objetivo de contar con más y mejores elementos de trabajo frente a las distintas emergencias que se presenten en el distrito.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste-r0mZo.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4714-julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste",
+    "fecha": "2026-12-04",
+    "volanta": "Institucional",
+    "fuente": "lanus",
+    "slug": "julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste"
+  },
+  {
+    "titulo": "AVANZAN LAS TAREAS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
+    "descripcion": "Los equipos del Municipio de Esteban Echeverría continúan realizando tareas de fumigación en el distrito para prevenir la reproducción del mosquito Aedes aegypti, transmisor de enfermedades virales como el dengue. En esta oportunidad, los trabajos se realizaron en los barrios El Manzanar, Patria Grande, Sarmiento, San Sebastián Oeste, El Gauchito y Transradio (9 de Abril); Santa Catalina y Parish Robertson (Luis Guillón); Don Conrado, San Norberto y Noreste Centro (Monte Grande); y El Retoño, Monte Chico, La Paz, Montecarlo, Cercanías, La Primavera, Las Chacritas, La Victoria, Los Pinos, Las Marinas y Colón (Monte Grande Sur). Como complemento de estas acciones, se recomienda a la comunidad realizar la limpieza de jardines, eliminar objetos que puedan acumular agua y utilizar repelentes, tanto ambientales como personales. Los operativos son gratuitos y están a cargo de personal autorizado por la comuna. Se recuerda que dicho personal no está facultado para realizar cobros por estos trabajos en la vía pública. Ante cualquier consulta o denuncia, las vecinas y los vecinos pueden comunicarse con el Centro de Atención al Vecino (CAV) llamando al 0810-999-6800, por WhatsApp al 15-5131-6800 (solo para chats) o enviando un correo electrónico a cavee@estebanecheverria.gob.ar.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/avanzan-las-tareas-de-fumigacin-en-esteban-echeverra-3/",
+    "fecha": "2026-12-05",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "avanzan-las-tareas-de-fumigacion-en-esteban-echeverria-6"
+  },
+  {
+    "titulo": "CONTINÚAN LOS TRABAJOS DE TOMADO DE JUNTAS EN LUIS GUILLÓN",
+    "descripcion": "El Municipio de Esteban Echeverría continúa con las tareas de tomado de juntas en calles y avenidas de las distintas localidades del distrito. En esta oportunidad, las cuadrillas estuvieron en la intersección de Domínguez y Madariaga, en la localidad de Luis Guillón. Estos trabajos permiten evitar filtraciones de agua que puedan provocar quiebres en el pavimento. Para ello, se rellenan las grietas y divisiones entre los bloques de la calzada con material asfáltico, lo que contribuye a preservar su durabilidad. Las tareas forman parte de un plan integral de mantenimiento vial que incluye pavimentación en asfalto y hormigón, bacheo con asfalto caliente y repavimentación. Los trabajos son realizados íntegramente con fondos municipales.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/continan-los-trabajos-de-tomado-de-juntas-en-luis-guilln/",
+    "fecha": "2026-12-05",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "continuan-los-trabajos-de-tomado-de-juntas-en-luis-guillon"
+  },
+  {
+    "titulo": "SE REALIZARÁ UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
+    "descripcion": "Lanús Gobierno informa que este viernes 4, sábado 5 y domingo 6 de diciembre se realizará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes lugares abiertos del distrito, con la finalidad de respaldar la labor comercial de los emprendedores y las emprendedoras locales y acercar alternativas de consumo a precios populares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-03-at-155352-mNlgD.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4713-se-realizara-una-nueva-edicion-de-la-feria-de-artesanias",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-realizara-una-nueva-edicion-de-la-feria-de-artesanias"
+  },
+  {
+    "titulo": "SE LLEVARÁN ADELANTE NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL “HECHO EN LANÚS”",
+    "descripcion": "Lanús Gobierno informa que el sábado 5 y domingo 6 de noviembre, de 16 a 20, se desarrollarán nuevas jornadas de la Feria de la Economía Social “Hecho en Lanús” en el Centro Cultural Leonardo Favio (avenida 25 de Mayo Nº 131, Lanús Oeste) y en la plaza Villa Obrera (Eva Perón N° 2400, Lanús Este). Durante ambos días, las vecinas y los vecinos tendrán la oportunidad de recorrer los puestos de emprendedores y emprendedoras locales, y comenzar a realizar las compras de cara a la festividad de la Navidad.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-03-at-144607-g6vs4.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4712-se-llevaran-adelante-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-llevaran-adelante-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
+  },
+  {
+    "titulo": "MONTE GRANDE: UN DETENIDO POR TENENCIA Y COMERCIALIZACIÓN DE ESTUPEFACIENTES",
+    "descripcion": "Con el aporte del Centro Operativo de Monitoreo (COM), la Policía bonaerense detuvo a un hombre por tenencia y comercialización de estupefacientes en Monte Grande. A través de las cámaras de videovigilancia del Municipio de Esteban Echeverría, los efectivos lograron identificar el punto de venta e iniciaron tareas de inteligencia con agentes encubiertos, lo que les permitió reunir las pruebas suficientes para llevar adelante el allanamiento en el lugar. Como resultado, se secuestraron 49 dosis de clorhidrato de cocaína, 22 de pasta base, una balanza digital, un teléfono celular y dinero en efectivo, presuntamente producto de la venta de drogas. Además, se detuvo a un hombre de 59 años, oriundo de Monte Grande, quien fue trasladado a la Comisaría 1ª de esa localidad y quedó a disposición de la Justicia. El Municipio de Esteban Echeverría cuenta actualmente con 1.783 cámaras fijas y domos de 360 grados en funcionamiento durante todo el año. El sistema se complementa con paradas seguras, tótems de emergencia y el Anillo Digital de Seguridad, que incorpora lectoras de patentes para detectar vehículos con pedido de secuestro o denuncia de robo.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/monte-grande-un-detenido-por-tenencia-y-comercializacion-de-estupefacientes/",
+    "fecha": "2026-12-04",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "monte-grande-un-detenido-por-tenencia-y-comercializacion-de-estupefacientes"
+  },
+  {
+    "titulo": "EXPO ESTEBAN ECHEVERRÍA: DETALLE DE LA GRILLA DE ARTISTAS Y ESPECTÁCULOS PARA ESTE FIN DE SEMANAS",
+    "descripcion": "Este sábado 5 y domingo 6 de diciembre, en Campo Amat (Alvear y Moreno, Monte Grande), se llevará a cabo una nueva edición de la tradicional Expo Esteban Echeverría, el evento gratuito y al aire libre para el cual se confirmó la grilla con los distintos espectáculos que se podrán disfrutar en vivo durante ambos días. Tanto el sábado como el domingo, las presentaciones artísticas comenzarán a partir de las 14 horas. Estas actividades se extenderán durante toda tarde, con el número final desde las 21 horas. La Expo Esteban Echeverría es una iniciativa del Gobierno municipal destinada a dar a conocer la producción de los emprendimientos del partido, fortalecer el comercio y ofrecer un espacio de difusión para artistas del municipio. A continuación, la grilla completa de artistas que pasarán por los escenarios: Sábado 5&#160;14 h &#8211; Ensamble Musical Municipal15 h &#8211; Parejas de Tango &#8211; Alumnos y alumnas de la Escuela Municipal de Artes y Oficios, Prof. Andrea Escudero y Fernando Turán16 h &#8211; Al cruce rock17:30 h &#8211; Coro Infanto Juvenil Municipal, dirigido por Raúl Fritzsche18 a 20 h &#8211; Masterclass de Ritmos, coordina: Subsecretaría de Deportes21 h &#8211; Musical “El Echeverriano”, dirigido por Oscar Murillo y Mabel Pimentel, con motivo del Centenario de Luis Guillón Domingo 6&#160;14 h &#8211; Ballet Luna Santiagueña14:30 h &#8211; Solistas de Canto &#8211; Alumnos y alumnas de la Escuela Municipal de Artes y Oficios, Prof. Irma Portillo15 h &#8211; Huenu y su banda16 h &#8211; Agrupación Herencia Salteña16:30 h &#8211; “Los Sariris” Charango &#8211; Alumnos y alumnas de la Escuela Municipal de Artes y Oficios, Prof. Leonardo Ramírez17 h &#8211; Dejando Huellas Rock18 h &#8211; Orquesta Infanto Juvenil La Cautiva, dirigida por Manuel García&#160;19 h &#8211; La Unik20 h &#8211; ETL&#160;21 h &#8211; Entre mundos, junto a invitados: Camerata Monte Grande y Orquesta de Cuerdas de Monte Grande",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/expo-esteban-echeverria-detalle-de-la-grilla-de-artistas-y-espectaculos-para-este-fin-de-semana/",
+    "fecha": "2026-12-04",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "expo-esteban-echeverria-detalle-de-la-grilla-de-artistas-y-espectaculos-para-este-fin-de-semanas"
+  },
+  {
+    "titulo": "FERNANDO GRAY Y LUIZ INÁCIO LULA DA SILVA EN URUGUAY",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, junto al presidente de Brasil, Luiz Inácio Lula da Silva, en el marco de la 31ª Cumbre de Mercociudades, que se desarrolla en Canelones, Uruguay. Durante el encuentro, Fernando Gray destacó la trayectoria del mandatario brasileño y su compromiso con una América Latina más justa e integrada, y señaló que representa un ejemplo para quienes creen en la política como herramienta de transformación. En estos días, Uruguay es escenario de importantes encuentros para la integración regional. Mientras el intendente participa de la Cumbre de Mercociudades, el presidente brasileño forma parte de la agenda de la 69ª Cumbre del Mercosur, en Montevideo. La historia del presidente brasileño es también parte de la historia de las luchas populares de nuestra región y de la construcción de una América Latina con más derechos y oportunidades.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-y-luiz-inacio-lula-da-silva-en-uruguay/",
+    "fecha": "2026-12-04",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-y-luiz-inacio-lula-da-silva-en-uruguay"
+  },
+  {
+    "titulo": "SE INAUGURARON LAS OBRAS DE PUESTA EN VALOR DE LA PLAZA SAN JOSÉ OBRERO",
+    "descripcion": "Lanús Gobierno llevó a cabo la inauguración de las obras de puesta en valor de la Plaza San José Obrero, delimitada por las calles Ucrania, Grecia, Dr. Ricardo Balbín y San Vladimiro en Lanús Oeste, con la finalidad de que la comunidad del barrio pueda disfrutar de un espacio público de calidad y con las mejores condiciones.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/inauguracion-1-vy9Li.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4711-se-inauguraron-las-obras-de-puesta-en-valor-de-la-plaza-san-jose-obrero",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-inauguraron-las-obras-de-puesta-en-valor-de-la-plaza-san-jose-obrero"
+  },
+  {
+    "titulo": "ABRIÓ LA PREINSCRIPCIÓN PARA LA COLONIA DE VERANO 2027",
+    "descripcion": "Lanús Gobierno informa que se encuentra abierta la preinscripción para que niños y niñas lanusenses, de 6 a 12 años inclusive, puedan participar de la Colonia de Verano 2027 en el distrito, con el objetivo de que disfruten de distintas actividades recreativas por la temporada estival.La misma se desarrollará de forma quincenal: del 4 al 15 de enero y del 18 al 29 de enero, de lunes a viernes, en los turnos de 8 a 12 y de 13 a 17. La propuesta incluye tres sedes: el Parque Central Las Colonias (Salta y Purita), el Club Social y Deportivo Belgrano (Suipacha N° 3641) y el Club Atlético Talleres (Cnel. Timote N° 3401), todos ubicados en Remedios de Escalada.Los interesados y las interesadas en formar parte, deberán realizar la preinscripción de sus hijos, hijas o familiares a través del sitio web www.lanus.gob.ar/colonia y, como segundo paso, tendrán que concurrir presencialmente al Parque Central Las Colonias de lunes a viernes, de 9 a 18 y hasta el 21 de diciembre, para entregar la ficha de autorización impresa, con fotocopia del DNI del menor y del tutor, madre o padre.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/colonia-de-veranooo-yKeks.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4710-abrio-la-preinscripcion-para-la-colonia-de-verano-2027",
+    "fecha": "2026-12-02",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "abrio-la-preinscripcion-para-la-colonia-de-verano-2027"
+  },
+  {
+    "titulo": "SIGUEN LAS OBRAS DEL PLAN DE PAVIMENTACIÓN EN VILLA CARAZA",
+    "descripcion": "Lanús Gobierno continúa con el desarrollo del Plan de Pavimentación 2024 - 2027 en diferentes barrios del distrito, con financiamiento 100% municipal, cuyo propósito es mejorar la circulación vehicular y peatonal, la seguridad vial y la calidad de vida de las y los lanusenses.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-173124-1-hqtx6.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4709-siguen-las-obras-del-plan-de-pavimentacion-en-villa-caraza",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "siguen-las-obras-del-plan-de-pavimentacion-en-villa-caraza"
+  },
+  {
+    "titulo": "NUEVOS TRABAJOS DE BACHEO EN MONTE GRANDE",
+    "descripcion": "Como parte de las acciones de mantenimiento de la red vial urbana, los equipos de trabajo del Municipio de Esteban Echeverría realizaron tareas de bacheo sobre la calle Jorge Miles, entre 9 de Julio y Domingo Faustino Sarmiento, y también sobre la calle Esteban Echeverría entre Nicolás Avellaneda y Jorge Miles, en Monte Grande. Las obras se llevan a cabo mediante la aplicación de asfalto caliente, una técnica que emplea mezcla asfáltica a alta temperatura que permite recomponer la superficie de la calzada y garantizar condiciones adecuadas de circulación para las vecinas y vecinos. Estas tareas se financian con recursos municipales y forman parte de un plan integral que también incluye pavimentación en asfalto y hormigón, repavimentación y sellado de juntas en distintos puntos de las cinco localidades del distrito.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/nuevos-trabajos-de-bacheo-en-monte-grande-5/",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "nuevos-trabajos-de-bacheo-en-monte-grande-2"
+  },
+  {
+    "titulo": "SE DESARROLLARÁ UNA NUEVA EDICIÓN DEL OPERATIVO TERRITORIAL “LANÚS TU GOBIERNO” EN LANÚS OESTE",
+    "descripcion": "Lanús Gobierno realizará una nueva edición del operativo territorial “Lanús Tu Gobierno” este viernes 4 de diciembre, de 9 a 13, en la Estación Villa Caraza (Tagle y 1º de Mayo, Lanús Oeste) con el objetivo de que la ciudadanía pueda contar con asesorías, información sobre políticas públicas y efectuar trámites vinculados a distintas áreas de la gestión en cercanía a sus hogares, entre otros beneficios.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-150432-FFVW1.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4708-se-desarrollara-una-nueva-edicion-del-operativo-territorial-lanus-tu-gobierno-en-lanus-oeste",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-desarrollara-una-nueva-edicion-del-operativo-territorial-lanus-tu-gobierno-en-lanus-oeste"
+  },
+  {
+    "titulo": "SE LLEVARÁ A CABO UNA NUEVA JORNADA DEL PROGRAMA “TARDES DE VACUNACIÓN” EN REMEDIOS DE ESCALADA",
+    "descripcion": "Lanús Gobierno realizará este viernes 4 de diciembre, de 17 a 20, una nueva jornada del programa “Tardes de Vacunación” en el Parque Central Las Colonias, ubicado en Salta y Purita, en la localidad de Remedios de Escalada.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-132638-mq0Y9.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4707-se-llevara-a-cabo-una-nueva-jornada-del-programa-tardes-de-vacunacion-en-remedios-de-escalada",
+    "fecha": "2026-12-01",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "se-llevara-a-cabo-una-nueva-jornada-del-programa-tardes-de-vacunacion-en-remedios-de-escalada"
+  },
+  {
+    "titulo": "JORNADA DE GESTIÓN AMBIENTAL EN CAMPO AMAT",
+    "descripcion": "El Municipio de Esteban Echeverría desplegó una jornada de promoción de gestión ambiental en Campo Amat, en la localidad de Monte Grande.&#160; Las vecinas y los vecinos se acercaron a dejar pilas gastadas y aceite de cocina usado para colaborar con su reciclado. Además, se les brindó información sobre cómo proteger, mantener y presentar el entorno natural. En simultáneo, se llevó a cabo una jornada de promoción de hábitos saludables, en la que profesionales de la salud realizaron controles de presión arterial, evaluaciones clínicas, aplicación de vacunas de Calendario Nacional Obligatorio y brindaron consejos para la prevención de la hipertensión y diabetes.&#160; La jornada se replica el primer miércoles de cada mes en Campo Amat (Belgrano y Origone, Monte Grande), con el objetivo de fomentar la concientización. Por otro lado, la recolección de pilas y aceite usado se lleva adelante también en la Puerta Histórica, de lunes a viernes, de 8 a 15 horas, en Nuestras Malvinas 119 (Monte Grande). El Municipio lleva adelante semana a semana distintas acciones para fomentar el cuidado de nuestros entornos. También se lleva adelante la limpieza y saneamiento de canales y arroyos para mejorar la calidad de vida de las vecinas y los vecinos.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/jornada-de-gestion-ambiental-en-campo-amat/",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "jornada-de-gestion-ambiental-en-campo-amat"
+  },
+  {
+    "titulo": "ENTREGA DE LENTES DEL PROGRAMA OFTALMOLÓGICO ECHEverRÍA EN ESCUELAS DE MONTE GRANDE Y EL JAGÜEL",
+    "descripcion": "En el marco del Programa Oftalmológico EcheVERría, el Municipio de Esteban Echeverría junto con la concejal local, Magui Gray, entregaron 458 pares de lentes a estudiantes de dos escuelas primarias y una escuela secundaria. En la Primaria N° 46 de Monte Grande se entregaron 153 anteojos, mientras que en la Primaria N° 23 de El Jagüel se distribuyeron otros 151 pares, al tiempo que se otorgaron otros 154 lentes en la Escuela Secundaria N° 13, también de El Jagüel.&#160; Anteriormente, profesionales de la salud del Municipio asistieron a dichos establecimientos para realizar controles de agudeza visual y así determinar quiénes necesitaban anteojos. Luego, cada estudiante eligió los marcos de los lentes que hoy se entregaron de forma gratuita en esas escuelas. El Programa Oftalmológico EcheVERría es una política pública local destinada a la detección temprana, diagnóstico y tratamiento de problemas de visión, garantizando el acceso a la salud visual y mejorar la calidad de vida de quienes no pueden acceder a este servicio. En lo que va de 2026, mediante este programa ya se entregaron 3.470 pares de anteojos.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/entrega-de-lentes-del-programa-oftalmologico-echeverria-en-escuelas-de-monte-grande-y-el-jaguel/",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "entrega-de-lentes-del-programa-oftalmologico-echeverria-en-escuelas-de-monte-grande-y-el-jaguel"
+  },
+  {
+    "titulo": "EL JAGÜEL: CONTINÚAN LOS TRABAJOS DE TOMADO DE JUNTAS",
+    "descripcion": "El Municipio de Esteban Echeverría sigue adelante con las obras de tomado de juntas en los distintos puntos del distrito. En esta oportunidad, los equipos trabajaron en Avenida Fair y P. Gandulfo, en la localidad de El Jagüel. Estas intervenciones se realizan con el fin de preservar la calidad y durabilidad del pavimento, y así mejorar la circulación en la vía pública para las vecinas y los vecinos de la localidad. Las obras de tomado de juntas forman parte de un plan integral de mantenimiento vial que incluye pavimentación en el asfalto y hormigón, bacheo con asfalto caliente y repavimentación.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/el-jaguel-continuan-los-trabajos-de-tomado-de-juntas-2/",
+    "fecha": "2026-12-02",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "el-jaguel-continuan-los-trabajos-de-tomado-de-juntas-2"
+  },
+  {
+    "titulo": "EN NOVIEMBRE, EL MUNICIPIO INVIRTIÓ $2.679.121,10 EN COMBUSTIBLE PARA LA ASOCIACIÓN DE BOMBEROS VOLUNTARIOS",
+    "descripcion": "Durante noviembre de 2026, el Municipio de Esteban Echeverría entregó 1.080,8 litros de combustible al Destacamento de Bomberos Voluntarios, en el marco del programa local de asistencia a instituciones de bien público. El aporte equivale a $2.679.121,10. En lo que va del año, la entidad recibió ya un total de 18.593,61 litros, por un valor acumulado de $39.448.664,81. Este suministro se realiza mensualmente desde hace más de 15 años a través de los recursos obtenidos por la recaudación municipal. Como cada mes, el Municipio continuará informando las partidas de combustible asignadas a la mencionada institución.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/en-noviembre-el-municipio-invirtio-2-679-12110-en-combustible-para-la-asociacion-de-bomberos-voluntarios/",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "en-noviembre-el-municipio-invirtio-267912110-en-combustible-para-la-asociacion-de-bomberos-voluntarios"
+  },
+  {
     "titulo": "Magdalena Sierra conoció “Avellito”, una propuesta de mascota para la ciudad creada por las y los alumnos de la primaria Nº50",
     "descripcion": "Se trata de una iniciativa de las y los estudiantes de sexto grado, que formó parte de un proyecto escolar en el marco de los 50 años del Golpe Cívico Militar.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-1-3-350x240.jpg",
@@ -330,108 +800,8 @@
     "slug": "magdalena-sierra-conocio-avellito-una-propuesta-de-mascota-para-la-ciudad-creada-por-las-y-los-alumnos-de-la-primaria-n50"
   },
   {
-    "titulo": "AVANZAN LAS TAREAS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
-    "descripcion": "El municipio de Esteban Echeverría continúa con las fumigaciones para frenar el mosquito Aedes aegypti en distintos barrios y recomienda a la población mantener sus espacios limpios y libres de agua. Los operativos son gratuitos y a cargo de personal autorizado.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/avanzan-las-tareas-de-fumigacin-en-esteban-echeverra-3/",
-    "fecha": "2026-12-05",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "avanzan-las-tareas-de-fumigacion-en-esteban-echeverria-6"
-  },
-  {
-    "titulo": "CONTINÚAN LOS TRABAJOS DE TOMADO DE JUNTAS EN LUIS GUILLÓN",
-    "descripcion": "El Municipio de Esteban Echeverría continúa con las tareas de tomado de juntas en calles y avenidas del distrito. En esta oportunidad, las cuadrillas trabajaron en la intersección de Domínguez y Madariaga, en la localidad de Luis Guillón. Estas acciones consisten en rellenar grietas y divisiones con material asfáltico para evitar filtraciones que dañen el pavimento. Las obras forman parte de un plan integral de mantenimiento vial que incluye bacheo y repavimentación, financiados íntegramente con fondos municipales.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/continan-los-trabajos-de-tomado-de-juntas-en-luis-guilln/",
-    "fecha": "2026-12-05",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "continuan-los-trabajos-de-tomado-de-juntas-en-luis-guillon"
-  },
-  {
-    "titulo": "MONTE GRANDE: UN DETENIDO POR TENENCIA Y COMERCIALIZACIÓN DE ESTUPEFACIENTES",
-    "descripcion": "La Policía bonaerense detuvo a un hombre por tenencia y comercialización de estupefacientes en Monte Grande tras operativos de inteligencia y allanamiento. Como resultado, se secuestraron drogas, dinero y elementos vinculados al tráfico, y el detenido fue trasladado a comisaría.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/monte-grande-un-detenido-por-tenencia-y-comercializacion-de-estupefacientes/",
-    "fecha": "2026-12-04",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "monte-grande-un-detenido-por-tenencia-y-comercializacion-de-estupefacientes"
-  },
-  {
-    "titulo": "EXPO ESTEBAN ECHEVERRÍA: DETALLE DE LA GRILLA DE ARTISTAS Y ESPECTÁCULOS PARA ESTE FIN DE SEMANAS",
-    "descripcion": "Este sábado 5 y domingo 6 de diciembre, en Campo Amat (Alvear y Moreno, Monte Grande), se realizará la Expo Esteban Echeverría, un evento gratuito y al aire libre organizado por el municipio. Las presentaciones artísticas comenzarán a las 14 horas y finalizarán a las 21 horas en ambos días. La grilla incluye espectáculos musicales, ballet, coros y una obra teatral, con el objetivo de difundir la producción local y fortalecer el comercio.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/expo-esteban-echeverria-detalle-de-la-grilla-de-artistas-y-espectaculos-para-este-fin-de-semana/",
-    "fecha": "2026-12-04",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "expo-esteban-echeverria-detalle-de-la-grilla-de-artistas-y-espectaculos-para-este-fin-de-semanas"
-  },
-  {
-    "titulo": "FERNANDO GRAY Y LUIZ INÁCIO LULA DA SILVA EN URUGUAY",
-    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, se reunió con el presidente de Brasil, Luiz Inácio Lula da Silva, durante la 31ª Cumbre de Mercociudades en Canelones, Uruguay. El encuentro se enmarca en la agenda de integración regional que se desarrolla en el país vecino.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-y-luiz-inacio-lula-da-silva-en-uruguay/",
-    "fecha": "2026-12-04",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "fernando-gray-y-luiz-inacio-lula-da-silva-en-uruguay"
-  },
-  {
-    "titulo": "NUEVOS TRABAJOS DE BACHEO EN MONTE GRANDE",
-    "descripcion": "El municipio de Esteban Echeverría realizó tareas de bacheo en Monte Grande sobre las calles Jorge Miles y Esteban Echeverría, con asfalto caliente, para mejorar la circulación.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/nuevos-trabajos-de-bacheo-en-monte-grande-5/",
-    "fecha": "2026-12-03",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "nuevos-trabajos-de-bacheo-en-monte-grande-2"
-  },
-  {
-    "titulo": "JORNADA DE GESTIÓN AMBIENTAL EN CAMPO AMAT",
-    "descripcion": "El Municipio de Esteban Echeverría organizó una jornada en Campo Amat para la recolección de residuos peligrosos y la promoción de hábitos saludables. Se habilitaron controles médicos y se brindó información sobre el cuidado del entorno. La iniciativa se repite mensualmente y cuenta con puntos de recolección adicionales en la localidad.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/jornada-de-gestion-ambiental-en-campo-amat/",
-    "fecha": "2026-12-03",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "jornada-de-gestion-ambiental-en-campo-amat"
-  },
-  {
-    "titulo": "ENTREGA DE LENTES DEL PROGRAMA OFTALMOLÓGICO ECHEverRÍA EN ESCUELAS DE MONTE GRANDE Y EL JAGÜEL",
-    "descripcion": "El Municipio de Esteban Echeverría, junto con la concejal Magui Gray, entregó 458 pares de lentes a estudiantes de tres escuelas públicas en el marco del Programa Oftalmológico Echeverría. La distribución se realizó en la Primaria N° 46 de Monte Grande, la Primaria N° 23 y la Secundaria N° 13 de El Jagüel. Previo a la entrega, profesionales municipales realizaron controles de agudeza visual para determinar quiénes necesitaban los anteojos, los cuales fueron elegidos por los alumnos.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/entrega-de-lentes-del-programa-oftalmologico-echeverria-en-escuelas-de-monte-grande-y-el-jaguel/",
-    "fecha": "2026-12-03",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "entrega-de-lentes-del-programa-oftalmologico-echeverria-en-escuelas-de-monte-grande-y-el-jaguel"
-  },
-  {
-    "titulo": "EL JAGÜEL: CONTINÚAN LOS TRABAJOS DE TOMADO DE JUNTAS",
-    "descripcion": "El Municipio de Esteban Echeverría continúa con las tareas de tomado de juntas en El Jagüel, específicamente en Avenida Fair y P. Gandulfo. Estas intervenciones buscan preservar el pavimento y mejorar la circulación en la localidad, dentro de un plan integral de mantenimiento vial.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/el-jaguel-continuan-los-trabajos-de-tomado-de-juntas-2/",
-    "fecha": "2026-12-02",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "el-jaguel-continuan-los-trabajos-de-tomado-de-juntas-2"
-  },
-  {
-    "titulo": "EN NOVIEMBRE, EL MUNICIPIO INVIRTIÓ $2.679.121,10 EN COMBUSTIBLE PARA LA ASOCIACIÓN DE BOMBEROS VOLUNTARIOS",
-    "descripcion": "El Municipio de Esteban Echeverría entregó 1.080,8 litros de combustible al Destacamento de Bomberos Voluntarios en noviembre, por un valor de $2.679.121,10. En lo que va del año, la institución ya recibió 18.593,61 litros, por un total de $39.448.664,81. El aporte se realiza mensualmente desde hace más de 15 años.",
-    "imagenUrl": null,
-    "urlNoticia": "https://www.estebanecheverria.gob.ar/en-noviembre-el-municipio-invirtio-2-679-12110-en-combustible-para-la-asociacion-de-bomberos-voluntarios/",
-    "fecha": "2026-12-01",
-    "volanta": null,
-    "fuente": "esteban-echeverria",
-    "slug": "en-noviembre-el-municipio-invirtio-267912110-en-combustible-para-la-asociacion-de-bomberos-voluntarios"
-  },
-  {
     "titulo": "JULIÁN ÁLVAREZ PRESENTÓ LAS 30 NUEVAS CAMIONETAS DE LA FLAMANTE PATRULLA DE PREVENCIÓN Y DISUASIÓN DE LANÚS",
-    "descripcion": "El intendente de Lanús, Julián Álvarez, presentó 30 camionetas Volkswagen Amarok destinadas a la nueva Patrulla de Prevención y Disuasión. La flota se sumará a las tareas de disuasión delictiva en los barrios del distrito.",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, llevó a cabo la presentación de las 30 camionetas Volkswagen Amarok que serán utilizadas por la nueva Patrulla de Prevención y Disuasión de Lanús, para aumentar las tareas de disuasión del delito en los diferentes barrios del distrito.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-084133-VuaYT.jpeg",
     "urlNoticia": "https://www.lanus.gob.ar/noticias/4706-julian-alvarez-presento-las-30-nuevas-camionetas-de-la-flamante-patrulla-de-prevencion-y-disuasion-de-lanus",
     "fecha": "2026-12-01",
@@ -441,7 +811,7 @@
   },
   {
     "titulo": "TRES DETENIDOS POR EL ROBO DE UN AUTO EN MONTE GRANDE",
-    "descripcion": "Personal de la Policía bonaerense detuvo a tres personas tras perseguir un Toyota Etios que había sido utilizado para robar un auto en Monte Grande. Tras un operativo cerrojo, los efectivos interceptaron el vehículo en Camino de Cintura y Petracca, donde fueron aprehendidos un hombre y dos mujeres. Además, se secuestraron el auto del crimen y un teléfono celular. La víctima recuperó su vehículo minutos después.",
+    "descripcion": "Con el apoyo de las imágenes aportadas por las cámaras de seguridad del Centro Operativo de Monitoreo (COM), personal de la Policía bonaerense detuvo a tres delincuentes que le habían robado el auto a un hombre en Monte Grande. El operativo comenzó tras una denuncia al 911 realizada por el dueño del vehículo. Según indicó, dos personas descendieron de una moto en el cruce de las calles Fiambalá y Chimondegui, en el barrio Nuestras Malvinas, y, armadas y con el apoyo de un Toyota Etios, le robaron su Chevrolet Prisma. A partir de la denuncia, y con el acompañamiento de las imágenes suministradas por las cámaras del COM, un móvil policial inició la persecución del Toyota Etios por distintas calles del distrito. Tras un operativo cerrojo, los efectivos interceptaron el vehículo en la intersección de Camino de Cintura y Petracca. Como resultado, fueron aprehendidos un hombre y dos mujeres, todos mayores de edad y con domicilio en 9 de Abril. Además, se secuestraron el Toyota Etios y un teléfono celular perteneciente a la víctima. Minutos más tarde, la Policía recuperó el Chevrolet Prisma, que había sido abandonado en Camino de Cintura y Moreno, en Luis Guillón. Las tres personas fueron trasladadas a la Comisaría Nuestras Malvinas. En la causa interviene la UFI N° 4 Descentralizada de Esteban Echeverría. El Centro Operativo de Monitoreo cuenta actualmente con 1.783 cámaras fijas y domos de 360 grados en funcionamiento durante las 24 horas. Este sistema de prevención se complementa con paradas seguras, tótems de emergencia y el Anillo Digital de Seguridad, que incorpora lectoras de patentes para detectar vehículos con pedido de secuestro o denuncia de robo.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/tres-detenidos-por-el-robo-de-un-auto-en-monte-grande/",
     "fecha": "2026-12-01",
@@ -451,7 +821,7 @@
   },
   {
     "titulo": "SE VIENE UNA NUEVA EDICIÓN DE EXPO ESTEBAN ECHEVERRÍA EN CAMPO AMAT",
-    "descripcion": "El sábado 5 y el domingo 6 de diciembre, Campo Amat albergará la Expo Esteban Echeverría, un evento gratuito y familiar que se realizará de 12 a 23 horas. En sus stands se exhibirán emprendimientos locales, se ofrecerá gastronomía y habrá espectáculos artísticos. La iniciativa municipal busca fortalecer la producción y el comercio del distrito, aunque la actividad podría suspenderse por lluvia.",
+    "descripcion": "El sábado 5 y el domingo 6 de diciembre, Campo Amat será sede de una nueva edición de Expo Esteban Echeverría, el evento gratuito que reúne propuestas para toda la familia en el distrito. Durante ambas jornadas, de 12 a 23 horas, las vecinas y los vecinos podrán recorrer stands de emprendimientos locales, disfrutar de una amplia oferta gastronómica y participar de distintas actividades recreativas. Además, habrá espectáculos en vivo y presentaciones artísticas con participación de talentos locales. Expo Esteban Echeverría es una iniciativa del Gobierno municipal destinada a fortalecer la producción local, acompañar a emprendedoras y emprendedores, impulsar el comercio y generar espacios de encuentro para la comunidad. La actividad se suspende en caso de lluvia.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/se-viene-una-nueva-edicion-de-expo-esteban-echeverria-en-campo-amat-2/",
     "fecha": "2026-12-01",
@@ -471,7 +841,7 @@
   },
   {
     "titulo": "JULIÁN ÁLVAREZ ENCABEZÓ EL ACTO DE COLACIÓN DE LA PRIMERA COHORTE DE LA POLICÍA MUNICIPAL DE LANÚS",
-    "descripcion": "El intendente de Lanús, Julián Álvarez, presidió el acto de graduación de los 74 agentes de la nueva Policía Municipal, quienes comenzarán a patrullar en conjunto con la Policía Bonaerense.",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó el acto de colación de la primera camada de la Policía Municipal de Lanús, compuesta por 74 agentes que a partir de mañana patrullarán las calles del distrito en binomios con el personal de la Policía de la Provincia, que en conjunto conforman un nuevo Cuerpo de Seguridad: la Patrulla de Prevención y Disuasión.“Este hecho tan importante que estamos concretando forma parte de un conjunto de políticas que venimos implementando, incluso desde antes de asumir la gestión. El diagnóstico que realizamos en el año 2013 en el Colegio de Abogados de Avellaneda – Lanús sobre la importancia de contar con un Poder Judicial Propio, la constitución de la carrera de Derecho en la UNDAV, la reciente conformación de la Cámara Penal del tan esperado Departamento Judicial de Avellaneda – Lanús, nos permitieron tener hoy 74 agentes formados, fruto de un trabajo muy profundo, para lograr una Lanús más segura”, inició Álvarez en su alocución.Las egresadas y los egresados completaron un ciclo de formación de 600 horas cátedra en la Escuela de Policía Municipal de Lanús, y trabajaron en temáticas vinculadas a la prevención territorial, seguridad vial, procedimientos policiales, primeros auxilios, resolución de conflictos, marco jurídico y derechos humanos, entre otros. La implementación del programa fue llevada adelante a través de convenios con la Universidad Nacional de Avellaneda (UNDAV) y el Instituto Universitario Vucetich.La conformación de este Cuerpo tiene la finalidad de aumentar la presencia del Estado en los barrios, prevenir delitos, situaciones de violencia y promover la proximidad con la comunidad mediante el trabajo articulado con la Policía Bonaerense, con la que patrullarán en binomio en las 30 nuevas camionetas Amarok que fueron adquiridas recientemente.La flota de seguridad se completa con los 90 móviles de Seguridad Ciudadana para aumentar la prevención en las calles; las 20 camionetas Jeep Renegade que realizan tareas de control en los ingresos y egresos a la ciudad; y los 24 vehículos con los que cuenta el Cuerpo de Motorizada para la realización de patrullajes más ágiles y prevenir delitos.También participaron de la actividad: la Jefa de Gabinete, Nadia Burgos; el secretario de Seguridad y Ordenamiento Urbano, Sebastián Castillo; y la subsecretaria de Policía de Prevención, Formación y Participación Ciudadana, Marina Pirro, entre otras autoridades y funcionarios municipales.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-encabezo-el-acto-de-colacion-de-la-primera-cohorte-de-la-policia-municipal-de-lanus-1-ZPD1O.jpeg",
     "urlNoticia": "https://www.lanus.gob.ar/noticias/4705-julian-alvarez-encabezo-el-acto-de-colacion-de-la-primera-cohorte-de-la-policia-municipal-de-lanus",
     "fecha": "2026-11-30",
@@ -491,7 +861,7 @@
   },
   {
     "titulo": "CONTINUAMOS CON LA ENTREGA DE LENTES DEL PROGRAMA OFTALMOLÓGICO ECHEverRÍA EN MONTE GRANDE",
-    "descripcion": "El Municipio de Esteban Echeverría, junto con la concejal Magui Gray, entregó 321 pares de lentes gratuitos a estudiantes de dos escuelas de Monte Grande. Previo a la entrega, profesionales realizaron controles de agudeza visual para determinar quiénes necesitaban los anteojos. En total, el programa ya entregó 3.151 pares de lentes en 2026.",
+    "descripcion": "En el marco del Programa Oftalmológico EcheVERría, el Municipio de Esteban Echeverría junto con la concejal local, Magui Gray, llevaron a cabo la entrega de 321 pares de lentes a estudiantes dos escuelas en Monte Grande.&#160; En la Escuela Primaria N° 24 se otorgaron 94 pares de anteojos, mientras que en la Escuela Secundaria N° 11 se distribuyeron otros 227 lentes a chicas y chicos de la institución.&#160; Previo a las entregas, profesionales de la salud del Municipio asistieron a dichos establecimientos para realizar controles de agudeza visual y así determinar quiénes necesitaban anteojos. Luego, cada estudiante eligió los marcos de los lentes que hoy se entregaron de forma gratuita en esas escuelas. El Programa Oftalmológico EcheVERría es una política pública local destinada a la detección temprana, diagnóstico y tratamiento de problemas de visión, garantizando el acceso a la salud visual y mejorar la calidad de vida de quienes no pueden acceder a este servicio. En lo que va de 2026, a través de este programa ya se entregaron 3.151 pares de anteojos.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/continuamos-con-la-entrega-de-lentes-del-programa-oftalmologico-echeverria-en-monte-grande/",
     "fecha": "2026-11-30",
@@ -501,7 +871,7 @@
   },
   {
     "titulo": "OPERATIVO DE SEGURIDAD Y CONTROL VEHICULAR EN MONTE GRANDE",
-    "descripcion": "El sábado 28 de noviembre, personal de Tránsito y Guardia Urbana, con apoyo policial, realizó un operativo de control vehicular en el centro de Monte Grande, en la intersección de Leandro N. Alem y Mariano Acosta. La acción se enfocó en el orden del tránsito y la concientización sobre el uso del casco y el cinturón. Al finalizar, se secuestraron tres vehículos por infracciones a la Ley Nacional de Tránsito Nº 24.449.",
+    "descripcion": "Durante la tarde del sábado 28 de noviembre, los equipos de Tránsito y Guardia Urbana local con el apoyo de la Policía bonaerense desplegaron un operativo de seguridad y control vehicular en el centro de Monte Grande, a la altura de Leandro N. Alem y Mariano Acosta. Los equipos trabajaron en el orden del tránsito, haciendo hincapié en la concientización sobre la importancia del uso de casco y cinturón como herramientas preventivas para garantizar la seguridad vial. Al finalizar la jornada, se contabilizaron tres vehículos secuestrados por infracciones a la Ley Nacional de Tránsito Nº 24.449.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/operativo-de-seguridad-y-control-vehicular-en-monte-grande-8/",
     "fecha": "2026-11-30",
@@ -511,7 +881,7 @@
   },
   {
     "titulo": "FERNANDO GRAY ENTREGÓ SUBSIDIOS PARA LA COMPRA DE MATERIALES PARA LA CONSTRUCCIÓN A CLUBES DE 9 DE ABRIL Y EL JAGÜEL",
-    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, entregó subsidios a dirigentes de dos clubes de la zona para la compra de materiales destinados al cerramiento de sus canchas.",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, recibió en el Edificio Municipal a dirigentes de los clubes Fuerza Joven El Zaizar (9 de Abril) y Los Pumas de La Sofía (El Jagüel), a los cuales les entregó un subsidio para la compra de materiales para la construcción para el cerramiento de sus respectivas canchas.&#160; “Los clubes de barrio son un especio que reúne a las familias y vecinos, y el lugar perfecto para que chicas y chicos practiquen actividades y se alejen de la calle y de todo lo que eso conlleva. Por eso, desde el Municipio estamos siempre atentos a sus necesidades y colaboramos para que vayan mejorando y ofreciendo mayores comodidades”, manifestó Fernando Gray, quien estuvo acompañado por la subsecretaria de Entidades Intermedias, Tamara Crosta. Además, estuvieron presentes el vicepresidente del Club Los Pumas de La Sofía , Hernán Delgado; el secretario, Jorge Álvarez; y la revisora de cuentas, Mariana Machuca. De parte del club Fuerza Joven El Zaizar participaron el presidente, Rubén Oronel; la tesorera, Natalia Juárez; la vocal titular, Luciana Saracho; los revisores de cuentas titulares, Ezequiel Morel y Nehuel Ruiz; y el vocal suplente, Martín Pugliese.&#160; El jefe comunal hizo entrega de un subsidio para cubrir los materiales necesarios para la construcción destinados, en ambas instituciones, a llevar adelante el cerramiento de sus respectivas canchas, lo que permitirá realizar actividades más allá de las eventuales condiciones climáticas.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-subsidios-para-la-compra-de-materiales-para-la-construccion-a-clubes-de-9-de-abril-y-el-jaguel/",
     "fecha": "2026-11-30",
@@ -521,7 +891,7 @@
   },
   {
     "titulo": "AVANZA LA CAMPAÑA PUERTA A PUERTA PARA LA PREVENCIÓN DEL DENGUE",
-    "descripcion": "El Municipio de Esteban Echeverría continúa con la campaña de prevención del dengue ante el fenómeno de El Niño. Los equipos realizan visitas puerta a puerta en distintos puntos del distrito, como Villa de Mayo, para capacitar a la población sobre la limpieza y eliminación de objetos que acumulen agua. Además, se realizan tareas diarias de fumigación autorizada y se ofrece atención al vecino para consultas y denuncias.",
+    "descripcion": "El Municipio de Esteban Echeverría continúa con la campaña de concientización y prevención contra el dengue, ante la presencia del fenómeno climático de El Niño. Los equipos realizan un trabajo puerta a puerta en distintos puntos del distrito y, en esta oportunidad, recorrieron el barrio Villa de Mayo, en la localidad de Luis Guillón. Previamente se capacitó al personal de la Unidad Sanitaria N° 1. Semana a semana se realizan visitas a las vecinas y los vecinos para brindarles información sobre las medidas para prevenir la reproducción del mosquito Aedes aegypti que transmite enfermedades virales como el dengue, tales como la limpieza de jardines y la eliminación de objetos que puedan acumular agua. Se hace hincapié en el descacharreo y al día siguiente de la visita las cuadrillas vuelven a pasar por la zona para recolectar los elementos que se hayan sacado de las casas. Complementariamente, la Comuna continúa llevando adelante tareas diarias de fumigación en todas las localidades del distrito. Se trata de operativos gratuitos que están a cargo de personal autorizado.&#160; Para cualquier consulta o denuncia, las vecinas y los vecinos pueden comunicarse con el Centro de Atención al Vecino (CAV) llamando al 0810-999-6800, por WhatsApp al 15-5131-6800 (solo para chats) o enviando un correo electrónico a cavee@estebanecheverria.gob.ar.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/avanza-la-campana-puerta-a-puerta-para-la-prevencion-del-dengue-2/",
     "fecha": "2026-11-30",
@@ -561,7 +931,7 @@
   },
   {
     "titulo": "EL COLECTIVO SANITARIO LLEGA AL PARQUE MUNICIPAL EL CICLÓN",
-    "descripcion": "El Colectivo Sanitario se instalará este miércoles, jueves y viernes en el Parque Municipal El Ciclón, en Lanús Oeste, para brindar controles preventivos y prestaciones médicas gratuitas.",
+    "descripcion": "Lanús Gobierno informa que el Colectivo Sanitario estará presente este miércoles 2, jueves 3 y viernes 4 de diciembre, de 10 a 14, en el Parque Municipal El Ciclón ubicado en Colón N° 4902, en Lanús Oeste, con el fin de facilitar el acceso a controles preventivos y a distintas prestaciones médicas gratuitas para las y los lanusenses del distrito.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-10-26-at-102631-am-HE8BE.jpeg",
     "urlNoticia": "https://www.lanus.gob.ar/noticias/4704-el-colectivo-sanitario-llega-al-parque-municipal-el-ciclon",
     "fecha": "2026-11-30",
@@ -571,7 +941,7 @@
   },
   {
     "titulo": "SE REALIZARÁN NUEVAS JORNADAS DE AUTOCUIDADO \"LANÚS SE PREPARA\"",
-    "descripcion": "El municipio de Lanús lanzará nuevas jornadas de autocuidado para enseñar a la población a prevenir riesgos y actuar ante emergencias.",
+    "descripcion": "Lanús Gobierno desarrollará nuevas Jornadas de Autocuidado bajo el lema “Lanús se prepara para afrontar riesgos climatológicos”, con el objetivo de brindar herramientas y conocimientos a las vecinas y a los vecinos para prevenir situaciones de riesgo y saber cómo actuar ante posibles emergencias.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-30-at-121220-kefTX.jpeg",
     "urlNoticia": "https://www.lanus.gob.ar/noticias/4703-se-realizaran-nuevas-jornadas-de-autocuidado-lanus-se-prepara",
     "fecha": "2026-11-30",
@@ -621,7 +991,7 @@
   },
   {
     "titulo": "OPERATIVOS DE SEGURIDAD Y CONTROL VEHICULAR EN 9 DE ABRIL Y EL JAGÜEL",
-    "descripcion": "El Municipio de Esteban Echeverría, con apoyo policial, realizó operativos nocturnos en 9 de Abril y El Jagüel. Se aplicaron controles de alcoholemia, revisión de documentación y se concientizó sobre el uso de cascos y cinturones. Como resultado, se secuestraron cinco vehículos por infracciones a la Ley Nacional de Tránsito.",
+    "descripcion": "El Municipio de Esteban Echeverría con el apoyo de la Policía bonaerense realizaron operativos nocturnos de seguridad y control vehicular en las plazas Manuel Belgrano y San Francisco de 9 de Abril, y en la Plaza de la Cultura de El Jagüel.&#160; El personal realizó test de alcoholemia y estupefacientes; y revisó la documentación obligatoria para circular (licencia de conducir, VTV, seguro y cédula). Además, concientizaron a conductoras y conductores acerca del uso de casco y cinturón de seguridad.&#160; Como resultado de los operativos realizados en la noche del sábado 28 de noviembre, se secuestraron cinco vehículos por faltas a la Ley Nacional de Tránsito Nº 24.449.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/operativos-de-seguridad-y-control-vehicular-en-9-de-abril-y-el-jaguel/",
     "fecha": "2026-11-29",
@@ -661,7 +1031,7 @@
   },
   {
     "titulo": "CONTINÚA LA INSCRIPCIÓN A LAS TECNICATURAS DE LA UTN",
-    "descripcion": "La UTN en Esteban Echeverría habilitó la inscripción online a tecnicaturas en Logística, Programación y Mecatrónica hasta el 15 de diciembre. El ingreso requiere aprobar el curso de nivelación de matemática, que se dictará de manera presencial desde febrero de 2027.",
+    "descripcion": "Hasta el 15 de diciembre estará abierta la inscripción online a las carreras que ofrece la Universidad Tecnológica Nacional (UTN) en Esteban Echeverría. En esta oportunidad, la propuesta académica incluye las tecnicaturas universitarias en Logística, Programación y Mecatrónica. Aquellas personas interesadas pueden inscribirse a través del siguiente link: www.frd.utn.edu.ar/ingresantes-tecnicaturas. A su vez, se informa que para ingresar deberán aprobar el Curso de Nivelación de Matemática, que se dictará de manera presencial del 1° de febrero de 2027 hasta el 12 de marzo de ese mismo año. Con este tipo de acciones, el Municipio fomenta la formación de profesionales y brinda mayores oportunidades de inserción laboral para las vecinas y los vecinos del distrito.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/continua-la-inscripcion-a-las-tecnicaturas-de-la-utn/",
     "fecha": "2026-11-29",
