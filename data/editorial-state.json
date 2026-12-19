@@ -840,6 +840,394 @@
     "https://www.estebanecheverria.gob.ar/continua-la-inscripcion-a-las-tecnicaturas-de-la-utn/": {
       "originalHash": "881281096240d9f9c58c789515e106e402609e6eee43c973a266d5eb728f0e26",
       "processedAt": "2026-12-05T20:33:13.899Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_viviendas_y_escrituras_familias_de_general_paz": {
+      "originalHash": "cde0c881032729dd7fe976dd291a9a4bcbfa6e81c5253a0d62af01518cd71c5f",
+      "processedAt": "2026-12-19T17:02:48.251Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_present%C3%B3_el_operativo_de_sol_sol_202627": {
+      "originalHash": "ad5a7d0ac22b32d4dae25eb0bafa460df660b4de392cc3ef1d26521c98532f2c",
+      "processedAt": "2026-12-19T17:02:48.883Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/el_ministerio_de_comunicaci%C3%B3n_p%C3%BAblica_elabor%C3%B3_un_cuadernillo": {
+      "originalHash": "8bf5879fbcfb7ce9d81024c9d45704224f2716ba973eca76174aa532c4254ecf",
+      "processedAt": "2026-12-19T17:02:49.513Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/el_ministerio_de_comunicaci%C3%B3n_p%C3%BAblica_y_ediciones_bonaerenses": {
+      "originalHash": "ff212295d9015d12b4834670670fe253eb8d61b221cc700e886aa1bf742e2dd0",
+      "processedAt": "2026-12-19T17:02:55.748Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_recorri%C3%B3_el_nuevo_centro_de_atenci%C3%B3n_primaria_de_la_salud_0": {
+      "originalHash": "20b9dacf8a9f899890b2846c951cf8469d1eeb15abc3b0f573a635419bcc48ff",
+      "processedAt": "2026-12-19T17:02:56.210Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_la_transformaci%C3%B3n_en_autov%C3%ADa_de_la_ruta_11_entre": {
+      "originalHash": "13b25d20d6c783f93c0abb26a72fdff56a5f683d50290bd2ec1cc11060b7d9be",
+      "processedAt": "2026-12-19T17:02:56.729Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_encabez%C3%B3_el_acto_de_egreso_de_2600_oficiales_de_la_polic%C3%ADa": {
+      "originalHash": "c6a210996cd3f7defcd14052d361d8075d8302cfefd94d8d3e06a776ba486c86",
+      "processedAt": "2026-12-19T17:02:57.747Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_encabez%C3%B3_una_clase_magistral_de_econom%C3%ADa_pol%C3%ADtica": {
+      "originalHash": "4246848d5ae25ec93fc11a9b96e5ca3d7b18efb8bb6f385ce63605177e00ca73",
+      "processedAt": "2026-12-19T17:03:01.409Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/m%C3%A1s_de_500_agentes_municipales_participaron_de_las_capacitaciones_en": {
+      "originalHash": "f21e949887594c0024e1b9701e80d4a72c715764dacd9ea6b61fa93312d9a3a9",
+      "processedAt": "2026-12-19T17:03:09.447Z"
+    },
+    "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_particip%C3%B3_de_la_inauguraci%C3%B3n_del_camping_de_satsaid": {
+      "originalHash": "f9d2a1d4f3e4470a366ed3bac5c1c04d36e942e1f795dd25eac04836dbebfd3e",
+      "processedAt": "2026-12-19T17:03:10.260Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4748-nueva-edicion-del-paseo-de-compras-25-de-mayo": {
+      "originalHash": "066fefce96a4777be44e26bff997ebbebe0357fd345d57215b3714b7ca02d9e5",
+      "processedAt": "2026-12-19T17:03:11.053Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4747-sigue-el-quirofano-movil-en-el-parque-municipal-general-san-martin": {
+      "originalHash": "d9c786d5283047dca0a07c88b02fc3236ffa1da14e4b99c168fbed8f1c921f49",
+      "processedAt": "2026-12-19T17:03:11.772Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4746-llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo": {
+      "originalHash": "2d7a139bab4fdfbee62b4894eadd96a5599d2403f3d5b96da18f8249f76db03e",
+      "processedAt": "2026-12-19T17:03:19.587Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4745-feria-de-artesanias-conoce-las-nuevas-jornadas-que-se-haran-en-el-distrito": {
+      "originalHash": "030fbeed970926283f8012e8db3340c1e0f23ff3941530b140c2027e65828929",
+      "processedAt": "2026-12-19T17:03:20.572Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4744-nueva-edicion-del-punto-de-castracion-itinerante": {
+      "originalHash": "719cb7c4a6ac90e8dbc823ef1a24b69ea73d520ec13853f11c57aef66d56afbb",
+      "processedAt": "2026-12-19T17:03:21.640Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4743-llegan-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus": {
+      "originalHash": "4a7460d4f49e77591ebfd6841c72fd84f703c64da6b10cc0dee8de9d0831fd5c",
+      "processedAt": "2026-12-19T17:03:22.613Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4742-se-hara-una-nueva-edicion-del-operativo-lanus-tu-gobierno-en-lanus-oeste": {
+      "originalHash": "68b252569064b9ec203694dc2e7fa19a083bd874fe2f9f6780a8aeb7b45bef91",
+      "processedAt": "2026-12-19T17:03:23.975Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4741-se-hara-el-festival-disfruta-navidad-en-lanus": {
+      "originalHash": "b17652aa8c3ea6e260a90ef26e442d4848c6959f430ed659475946c04c67894c",
+      "processedAt": "2026-12-19T17:03:24.710Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4740-continua-la-ejecucion-del-plan-de-pavimentacion-en-gerli-oeste": {
+      "originalHash": "bdbb37f194a9dd50c1255804e7dab35f09570a320cc8a3ea6556f47c7a2a9e7a",
+      "processedAt": "2026-12-19T17:03:25.536Z"
+    },
+    "https://www.mda.gob.ar/noticias/estan-disponibles-los-resultados-al-plan-de-viviendas-municipal-tu-casa-tu-futuro/": {
+      "originalHash": "a074b68cc9eea9cd072d64c30f24bab2e38bd65e3463059eca8e6b195353674d",
+      "processedAt": "2026-12-19T17:03:26.148Z"
+    },
+    "https://www.mda.gob.ar/noticias/la-intendenta-magdalena-sierra-y-el-ministro-javier-alonso-encabezaron-un-homenaje-por-el-205-aniversario-de-la-policia-de-la-provincia-de-buenos-aires/": {
+      "originalHash": "f0dd1dfdb1d75d71b81420d8bbc65f9d7631d008633ff774b04dde3b8ad963da",
+      "processedAt": "2026-12-19T17:03:27.872Z"
+    },
+    "https://www.mda.gob.ar/noticias/magdalena-sierra-entrego-certificados-de-aptitud-ambiental/": {
+      "originalHash": "0bf65845533f8e44d48cfb572b99eaa38f40d8ea89ea2238317d69e43ca15414",
+      "processedAt": "2026-12-19T17:03:28.404Z"
+    },
+    "https://www.mda.gob.ar/noticias/magdalena-sierra-presento-el-plan-hidrico-2026-2027-en-todas-las-localidades-de-avellaneda/": {
+      "originalHash": "bc5971c130400e738e72b172ed636f37d756fc5d041322901c5173e8cdce4bbf",
+      "processedAt": "2026-12-19T17:03:28.968Z"
+    },
+    "https://www.mda.gob.ar/noticias/se-realizo-una-degustacion-y-cata-de-vinos-bonaerenses-en-el-centro-viticola-de-avellaneda/": {
+      "originalHash": "b682590aa4cd39aa20e8f02702863b3dcc27da7c60598f6db7d4ea08ee74f853",
+      "processedAt": "2026-12-19T17:03:29.680Z"
+    },
+    "https://www.mda.gob.ar/noticias/mas-de-20-mil-personas-visitaron-la-fiesta-nacional-del-pan-dulce-en-avellaneda/": {
+      "originalHash": "79e275fd77982015a3b7e0e10b93ce63f0523420afdcf0add7ec47400e1fd7eb",
+      "processedAt": "2026-12-19T17:03:30.290Z"
+    },
+    "https://www.mda.gob.ar/noticias/en-el-dia-de-los-derechos-humanos-magdalena-sierra-participo-del-encuentro-de-soberania-y-genero-en-el-museo-malvinas/": {
+      "originalHash": "c98eeaf09886f945429471360bf3a4b9feb5b3d5471c4b0fb15d26aba3ed2144",
+      "processedAt": "2026-12-19T17:03:31.001Z"
+    },
+    "https://www.mda.gob.ar/noticias/mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda/": {
+      "originalHash": "9145449cbbb40c4e2747d4c9bf560cae98a693771b0c7a195b44c61656584e48",
+      "processedAt": "2026-12-19T17:03:31.527Z"
+    },
+    "https://www.mda.gob.ar/noticias/gran-convocatoria-en-la-batukada-2026-en-el-parque-dominico/": {
+      "originalHash": "a21cdb10aa45d9cd78ff4f9b98573d25847918c2baa24d9ba1f8cf493da13f3b",
+      "processedAt": "2026-12-19T17:03:32.106Z"
+    },
+    "https://www.mda.gob.ar/noticias/33040/": {
+      "originalHash": "5b694d688d998a3d77df37ad0ea78d9cc6a97742f9293d4dc8571d4bd3cce87a",
+      "processedAt": "2026-12-19T17:03:33.610Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-entreg-diplomas-y-calzado-deportivo-a-egresadas-y-egresados-de-la-escuela-municipal-de-arbitraje-de-ftbol/": {
+      "originalHash": "66282dd731a9612e91e7cb8d76a370b1369d57b8e20e3eba95dd685993b81931",
+      "processedAt": "2026-12-19T17:03:34.445Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-particip-de-la-celebracin-por-el-25-aniversario-del-movimiento-cristiano-y-misionero-elim/": {
+      "originalHash": "f427c46223512b64c1b053f12bfbea6d19336b91249d5af76d698ec0ab10ee53",
+      "processedAt": "2026-12-19T17:03:35.495Z"
+    },
+    "https://www.estebanecheverria.gob.ar/continan-las-tareas-de-fumigacin-en-esteban-echeverra/": {
+      "originalHash": "2cbef5c37d99c73ffe3b34368a879ad6d52e730f38e951315b629727be099d36",
+      "processedAt": "2026-12-19T17:03:36.452Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-inaugur-stop-go-y-entreg-un-subsidio-para-robtica-en-el-colegio-san-agustn/": {
+      "originalHash": "44b525c2407e139a22276e59287c2112d63380b4face05514ef37f8bc34ef82f",
+      "processedAt": "2026-12-19T17:03:37.319Z"
+    },
+    "https://www.estebanecheverria.gob.ar/avanzan-las-tareas-de-tomado-de-juntas-en-el-jagel/": {
+      "originalHash": "f83fd25ccd943ab65adb64ca40725be342fdab46f3ba85fcb62c55751d13c896",
+      "processedAt": "2026-12-19T17:03:38.418Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-particip-de-la-presentacin-del-libro-de-gustavo-vera-la-amistad-no-se-negocia/": {
+      "originalHash": "0f4e6e7a6d32bbc277d7fe51631ec8ea75424171441171d69abb9e7f23ae4fcf",
+      "processedAt": "2026-12-19T17:03:39.354Z"
+    },
+    "https://www.estebanecheverria.gob.ar/9-de-abril-vecinas-y-vecinos-accedieron-a-un-nuevo-operativo-de-recarga-de-garrafas/": {
+      "originalHash": "332fd6d0cf0533d39ef6cd0cc76cbd2bf6a06ae7b53f7b2e2e12cd605452ba2f",
+      "processedAt": "2026-12-19T17:03:42.828Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-y-gabriel-katopodis-encabezaron-una-reunion-y-recorrida-de-obra-en-esteban-echeverria/": {
+      "originalHash": "fe19ef51a376c7d1e41afddbf54fe494a153b250c3e7a4f98bbf3ccb027638e1",
+      "processedAt": "2026-12-19T17:03:44.130Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-se-reunio-con-el-subsecretario-de-fiscalizacion-y-control-policial-del-amba/": {
+      "originalHash": "27dd7f3557fe25812e99a2a2cf54fa4eaec972cfa37e1b7047c84ff2dbf0e8f9",
+      "processedAt": "2026-12-19T17:03:44.919Z"
+    },
+    "https://www.estebanecheverria.gob.ar/el-jaguel-tres-detenidos-por-robo-y-venta-de-drogas/": {
+      "originalHash": "255928af13f55b6dba5bb498eadf72a64ea58a4c719b82cef5826aa492ff6f04",
+      "processedAt": "2026-12-19T17:04:03.561Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4739-se-viene-otro-operativo-del-programa-tardes-de-vacunacion": {
+      "originalHash": "566a15d874ba9d3ef61f4c300b717dd410e381611fa5ae0631d33f0d47d27111",
+      "processedAt": "2026-12-19T17:04:04.016Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4738-abrio-la-preinscripcion-para-la-colonia-de-verano-inclusiva": {
+      "originalHash": "7f751f21a7aa270ee274796211d16c5c7ba27a2b96231a0bcbd59e2990c3a03e",
+      "processedAt": "2026-12-19T17:04:04.780Z"
+    },
+    "https://www.estebanecheverria.gob.ar/continuan-los-trabajos-de-bacheo-en-monte-grande-12/": {
+      "originalHash": "168b9caed990a2d6a62b8597a6ef0a61b30473dca930f54036db98cf3c89d44a",
+      "processedAt": "2026-12-19T17:04:05.837Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-se-reunio-con-el-comisario-mayor-flavio-marino-director-de-la-ddi/": {
+      "originalHash": "7b4dd534e8cc802927452b90049bcede20633e62c4684738300a280829dc273f",
+      "processedAt": "2026-12-19T17:04:07.749Z"
+    },
+    "https://www.estebanecheverria.gob.ar/este-sabado-los-centros-comerciales-de-9-de-abril-y-el-jaguel-seran-peatonales-para-fomentar-las-compras-navidenas/": {
+      "originalHash": "f3c135fa86da7aa61b0b39bb6cbcdba1022e5b639cb881aa1f8cce549f189a61",
+      "processedAt": "2026-12-19T17:04:08.557Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-se-reunio-con-representantes-de-clubes-de-monte-grande-y-el-jaguel/": {
+      "originalHash": "bc33afaaf81c9a42049107f4a7d8a9b1f345d21312e30443cec497939748d9dd",
+      "processedAt": "2026-12-19T17:04:09.289Z"
+    },
+    "https://www.estebanecheverria.gob.ar/entrega-de-32-certificados-de-formacion-laboral-en-la-escuela-secundaria-n-13/": {
+      "originalHash": "3471f844e1fea56fca732efd1d1800b35c57bb3efd764fcddf3fb37e799166d7",
+      "processedAt": "2026-12-19T17:04:10.205Z"
+    },
+    "https://www.estebanecheverria.gob.ar/nuevo-operativo-de-recarga-de-garrafas-a-precio-accesible/": {
+      "originalHash": "cf2ddb6a4f15daf85dc212bad8b6e9fc48f0b4fe1c929e29311e29f4c3fd80b0",
+      "processedAt": "2026-12-19T17:04:11.248Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-sillas-de-ruedas-a-vecinas-y-vecinos-del-distrito/": {
+      "originalHash": "db6573862e757cbedda15cd1cc01344e01c7ac9249991360cec6a6b4a32b51b0",
+      "processedAt": "2026-12-19T17:04:12.123Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4737-julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin": {
+      "originalHash": "fbd02d13b35582d73b235d3b5583289f89bae8537a8b01fcda7203938fa350ec",
+      "processedAt": "2026-12-19T17:04:13.640Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4736-el-colectivo-sanitario-va-a-estar-en-valentin-alsina": {
+      "originalHash": "d0701b7c7957f3df3095b93258a844331b739eff6c5eb85a736a110f800f5bf5",
+      "processedAt": "2026-12-19T17:04:17.302Z"
+    },
+    "https://www.estebanecheverria.gob.ar/nuevos-trabajos-de-bacheo-en-el-jaguel-3/": {
+      "originalHash": "558f03a8f2d17fa574c89c05b63c6f4293bbb91c5b870e869d416fbe9c1bcdb6",
+      "processedAt": "2026-12-19T17:04:18.273Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-diplomas-a-egresadas-y-egresados-de-la-utn-2/": {
+      "originalHash": "c04042884a3e8a0d4f7e7c7dbbd77999d9aa319fae91a7041c533f2f6eae2d6e",
+      "processedAt": "2026-12-19T17:04:19.235Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4735-papa-noel-llega-a-los-diferentes-barrios-de-lanus": {
+      "originalHash": "ca417c945bae5b733f4b57822341503d7de0267f23f9d37ebae6031b99de06f4",
+      "processedAt": "2026-12-19T17:04:20.099Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4734-se-vienen-nuevas-jornadas-del-programa-plazas-saludables": {
+      "originalHash": "8aeb23c4e0770ece7b08c34762d2a637dbeb9e1db501d69c849c2254b4982ea3",
+      "processedAt": "2026-12-19T17:04:22.873Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-diplomas-a-1-052-egresadas-y-egresados-adultos-de-diferentes-modalidades/": {
+      "originalHash": "2579fc6b11269038a78d2d83c5ab779e30a01af65ff024ede9b8c644a6606153",
+      "processedAt": "2026-12-19T17:04:23.965Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-certificados-del-programa-copret-a-400-estudiantes/": {
+      "originalHash": "a8614af84c648e2863933b885c3d58c67ab08d03ba9198bf087fbe79962693b7",
+      "processedAt": "2026-12-19T17:04:24.542Z"
+    },
+    "https://www.estebanecheverria.gob.ar/operativos-de-seguridad-y-control-vehicular-en-plazas-de-monte-grande-9-de-abril-y-el-jagel/": {
+      "originalHash": "e4b6e5eb1abe447450ccfeb28cc63aa71caa37ed57b023c9965021483cc38537",
+      "processedAt": "2026-12-19T17:04:25.589Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-se-reunio-con-representantes-de-clubes-de-9-de-abril-y-luis-guillon/": {
+      "originalHash": "18084ea88e42cab52b692f0f4caae23a98818b612313f27441ec1441c19535a8",
+      "processedAt": "2026-12-19T17:04:26.213Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-visit-la-iglesia-vida-abundante-de-monte-grande-con-motivo-de-su-52-aniversario/": {
+      "originalHash": "9a9d21a165d2f9f11ec7a07dc92dc4a48ef9fff124ac3e97648d708e6d84ef36",
+      "processedAt": "2026-12-19T17:04:32.539Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4733-se-realizaran-nuevas-jornadas-de-salud-para-infancias-en-lanus-este-y-oeste": {
+      "originalHash": "d6d96296ede180ce144e8610d540a6ec951c16d8c6f0b73b35287106e55607ea",
+      "processedAt": "2026-12-19T17:04:33.414Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-se-reuni-con-autoridades-del-consulado-general-de-la-repblica-oriental-del-uruguay-en-buenos-aires/": {
+      "originalHash": "fd427d3197d6d76189f6995ea03f6416accad6fd30da24cd586af5bf475313fe",
+      "processedAt": "2026-12-19T17:04:34.067Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-entreg-tarjetas-del-plan-ms-vida-a-familias-de-esteban-echeverra/": {
+      "originalHash": "1dc782275f760b2d3e859fcaa93dd9c0eca814b81bbad0163a2e75e985b6bb32",
+      "processedAt": "2026-12-19T17:04:34.594Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-particip-del-20-aniversario-del-centro-de-jubilados-y-pensionados-docentes-de-esteban-echeverra/": {
+      "originalHash": "58562a9bbc3290cad2ca9cf4e3674be11ee53db3ebb3dd24071aeecb90915b2a",
+      "processedAt": "2026-12-19T17:04:35.845Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-particip-de-la-entrega-de-diplomas-a-egresadas-y-egresados-de-la-universidad-nacional-de-las-artes/": {
+      "originalHash": "a2330cd24b83cc2b6e3a55c7c6f540c048cfa746a3e283018217a40eae9862c5",
+      "processedAt": "2026-12-19T17:04:37.107Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-participo-del-40-aniversario-de-la-escuela-primaria-n-51-de-el-jaguel/": {
+      "originalHash": "24ecb0bf17c16dd0d4fd670b2394461f6abb8cbbfd78cbefc9428b27e2e8c6f0",
+      "processedAt": "2026-12-19T17:04:38.464Z"
+    },
+    "https://www.estebanecheverria.gob.ar/el-jaguel-continuan-las-obras-de-bacheo/": {
+      "originalHash": "18d48fca3a2c50e70437d7b021f615741a7fbf0451a898303e22d316cd31072d",
+      "processedAt": "2026-12-19T17:04:39.527Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4732-llega-un-nuevo-operativo-ambiente-si-con-recepcion-de-raees": {
+      "originalHash": "58f39fa1c2429e5fa052ed5f58098b712b98318e078048344e696e3d45d995ee",
+      "processedAt": "2026-12-19T17:04:40.653Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4731-se-concretara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo": {
+      "originalHash": "e52368b29080338658e741a37bb2276c5d10bbdc427b7a1479afe11d979f5907",
+      "processedAt": "2026-12-19T17:04:42.345Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4730-continua-el-quirofano-movil-en-el-parque-municipal-general-san-martin": {
+      "originalHash": "6eea50d35c6274d861c1ccc1d4d2a568418648e2c3d1b7151be1a09910b83cd1",
+      "processedAt": "2026-12-19T17:04:43.111Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4729-se-desarrollara-una-nueva-jornada-de-autocuidado-lanus-se-prepara-en-el-parque-central-las-colonias": {
+      "originalHash": "40350896e8d841981fc5213ce5aa0579b27d16bf6e7f2cbb9762541d86045c2a",
+      "processedAt": "2026-12-19T17:04:43.890Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4728-se-lleva-a-cabo-una-nueva-edicion-de-la-feria-de-artesanias": {
+      "originalHash": "cc411517bc3f2792b55d421a149b6c6a2b8fdaca79881951401a918abbe1a33a",
+      "processedAt": "2026-12-19T17:04:45.011Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4727-se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus": {
+      "originalHash": "41f84e6a80d48a518fc149992b0ca70ec11337d2a374ab4e83ce461af8ca68df",
+      "processedAt": "2026-12-19T17:04:45.699Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4726-continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli": {
+      "originalHash": "520b209de59f6bb8e14fb982f669a3257c773bee59aaa5233b45ed767c84f5de",
+      "processedAt": "2026-12-19T17:04:53.570Z"
+    },
+    "https://www.estebanecheverria.gob.ar/continuan-los-trabajos-de-fumigacion-en-esteban-echeverria-5/": {
+      "originalHash": "6d0d75d03490cf8651a1f572ebaee3d3b6ad4388c6bd2dc323da38756e51d1dc",
+      "processedAt": "2026-12-19T17:04:54.113Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4725-llega-una-nueva-edicion-del-punto-de-castracion-itinerante": {
+      "originalHash": "92de0ade061b30961d52cb96b3bd7a17b6c778317dba1fa351fd72d231a286ee",
+      "processedAt": "2026-12-19T17:04:54.817Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4724-siguen-los-trabajos-de-renovacion-de-los-espacios-publicos-en-lanus-este": {
+      "originalHash": "197c487d5e8667cb9fbad1feb26331be5cf3e83d4431f448b73550dff0cd8292",
+      "processedAt": "2026-12-19T17:04:56.418Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4723-llega-una-nueva-jornada-del-programa-tardes-de-vacunacion-a-valentin-alsina": {
+      "originalHash": "d5cee3f9c814d9e89ef6257e23191eeca627be9bbd39254c9aa908dca7924089",
+      "processedAt": "2026-12-19T17:04:56.905Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-74-notebooks-del-programa-conectar-igualdad-de-la-provincia-de-buenos-aires-a-egresadas-y-egresados-de-educacion-especial-estatal/": {
+      "originalHash": "169b12737c3cbf47400496f766db1a15fe71521d0968b5816a76e6923e72bb0a",
+      "processedAt": "2026-12-19T17:04:57.759Z"
+    },
+    "https://www.estebanecheverria.gob.ar/monte-grande-sur-el-municipio-continua-con-las-obras-de-bacheo/": {
+      "originalHash": "4df2c2c85ed524ea2fd6468767fd7115e1522c3a7a5f81ce53bc41183d2364e2",
+      "processedAt": "2026-12-19T17:04:58.546Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-participo-del-almuerzo-de-fin-de-ano-del-centro-de-almaceneros-de-esteban-echeverria/": {
+      "originalHash": "da00da5bc80ff19df0f4a5a0622196c6c376a949548dc206efc2031f92df9cc6",
+      "processedAt": "2026-12-19T17:05:03.048Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4722-se-llevara-a-cabo-una-nueva-edicion-del-operativo-lanus-tu-gobierno-en-lanus-este": {
+      "originalHash": "e445be5b10fd1848917032ca4257b125001f348694f683ae712519e91f1696d7",
+      "processedAt": "2026-12-19T17:05:04.055Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4721-el-colectivo-sanitario-llega-a-monte-chingolo": {
+      "originalHash": "3943eab9b7697e02bc64c079216cb9010231f0e943e68005569e98afe02880fc",
+      "processedAt": "2026-12-19T17:05:04.706Z"
+    },
+    "https://www.estebanecheverria.gob.ar/programa-oftalmologico-echeverria-el-municipio-entrego-4-068-pares-de-lentes-en-2026/": {
+      "originalHash": "7c9886007e09d97c5e682d24144f691a30ef50a2005b3cee126440e02ca154da",
+      "processedAt": "2026-12-19T17:05:05.861Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-asistio-a-la-misa-por-el-dia-de-la-inmaculada-concepcion-de-la-virgen-maria-2/": {
+      "originalHash": "aaa361cff531d52c127f7108ea7230117a7b52ad1d68cc41769e4c38896a6dd2",
+      "processedAt": "2026-12-19T17:05:06.725Z"
+    },
+    "https://www.estebanecheverria.gob.ar/el-municipio-avanza-con-las-tareas-de-bacheo-en-monte-grande-sur/": {
+      "originalHash": "b251bd37cf2db02d00625964c29e988a72b91da36d522983c20afc4a2b42d951",
+      "processedAt": "2026-12-19T17:05:07.576Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-acompa-a-la-comunidad-de-la-iglesia-evanglica-mi-casa-asamblea-de-dios/": {
+      "originalHash": "51d152a5c0ca031ec6301e7b014a592e757ab3daefcfda5ebb173a1d64dc8bdc",
+      "processedAt": "2026-12-19T17:05:08.461Z"
+    },
+    "https://www.estebanecheverria.gob.ar/programa-oftalmolgico-echeverra-controles-visuales-a-estudiantes-de-escuela-primarias-y-secundarias-del-distrito/": {
+      "originalHash": "1d912e5fe663abd1c6bf6311c90962c0245484e9e9f87c091d58ec9a194cacda",
+      "processedAt": "2026-12-19T17:05:10.098Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4720-llega-el-festival-unidos-por-escalada-con-los-shows-de-rafaga-los-autenticos-decadentes-y-los-tulipanes": {
+      "originalHash": "eec12d0b2b8e512ee9145d11255ac61e312e018851fa337bdb6af566b9ce35b1",
+      "processedAt": "2026-12-19T17:05:11.348Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-asisti-a-la-celebracin-del-42-aniversario-de-la-unin-tradicionalista-el-pial-de-esteban-echeverra/": {
+      "originalHash": "61f77b1163c58c0e1d8a7fa55b9b69b3e07cdc78db4c7d3f16b0fc80945c1c67",
+      "processedAt": "2026-12-19T17:05:12.144Z"
+    },
+    "https://www.estebanecheverria.gob.ar/el-municipio-realiz-operativos-de-seguridad-y-control-vehicular-en-el-jagel/": {
+      "originalHash": "55f0cfb1681ddbccc956b76ab6a2fe1ba6347ac4e3ee4019fdef31d22f82527b",
+      "processedAt": "2026-12-19T17:05:13.116Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4719-se-llevaran-adelante-nuevas-jornadas-de-autocuidado-lanus-se-prepara": {
+      "originalHash": "03b3fe5110bfac2500cc4e029e7b6374f968b789b8d8f0a3b9608113abd75b89",
+      "processedAt": "2026-12-19T17:05:13.680Z"
+    },
+    "https://www.estebanecheverria.gob.ar/fernando-gray-recorri-la-expo-esteban-echeverra/": {
+      "originalHash": "e75a299b0bfd9c33cea8b13379af0a9fdfc76f6c8b32299217037e6975def1ec",
+      "processedAt": "2026-12-19T17:05:14.712Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4718-se-brindan-importantes-descuentos-en-el-pago-de-multas": {
+      "originalHash": "6e7cdae9a3fb83bc085f9fcabc54856dbd52687aaf5954ef4b518daf788a94a2",
+      "processedAt": "2026-12-19T17:05:15.571Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4717-nueva-edicion-de-plazas-saludables-conoce-cuales-son-los-puntos-asignados": {
+      "originalHash": "20448e1f506fff5c37339545c7c8b55dd53ddad1b4a6350c0210fddf9bb8607b",
+      "processedAt": "2026-12-19T17:05:16.341Z"
+    },
+    "https://www.lanus.gob.ar/noticias/4716-llega-una-nueva-edicion-del-operativo-ambiente-si": {
+      "originalHash": "c34255e1210a3b8ad8962a8969a599923b4e7806bacd16f31d9b1c5c548b72c7",
+      "processedAt": "2026-12-19T17:05:17.799Z"
+    },
+    "https://www.estebanecheverria.gob.ar/cronograma-de-servicios-durante-los-prximos-feriados-2/": {
+      "originalHash": "06d15c184f22a9cc7f7ecefccc851fafe24bca75860b438451498d4bbc9e5723",
+      "processedAt": "2026-12-19T17:05:19.316Z"
+    },
+    "https://www.estebanecheverria.gob.ar/con-gran-concurrencia-finaliz-el-primer-da-de-expo-esteban-echeverra/": {
+      "originalHash": "c7f2da4ca2f0a513b057c6455bdb3bc147762e689b7c4758628862d00cbc67f3",
+      "processedAt": "2026-12-19T17:05:19.856Z"
     }
   }
 }
