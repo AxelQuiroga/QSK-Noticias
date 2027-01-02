@@ -6,6 +6,7 @@ const URL_NOTICIA_OLE = /^https:\/\/(?:www\.)?ole\.com\.ar(?:[/:?#]|$)/i;
 const URL_IMAGEN_OLE = /^https:\/\/(?:www\.)?ole\.com\.ar(?:[/:?#]|$)/i;
 const FECHA_ISO =
   /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
+const MAX_OLE_SLUG_LENGTH = 120;
 
 const oleNewsSchema = z.object({
   id: z.string().trim().min(1, "id no puede estar vacío"),
@@ -85,9 +86,32 @@ export function ordenarNoticiasOle(noticias: readonly OleNews[]): OleNews[] {
   });
 }
 
+/**
+ * Comprueba que el truncamiento no haya producido rutas locales duplicadas.
+ * Dos noticias con el mismo slug no pueden generar páginas estáticas distintas.
+ */
+export function validarSlugsOleUnicos(noticias: readonly OleNews[]): void {
+  const idsPorSlug = new Map<string, string>();
+
+  for (const noticia of noticias) {
+    const slug = getOleSlug(noticia);
+    const idExistente = idsPorSlug.get(slug);
+
+    if (idExistente) {
+      throw new Error(
+        `Slug de noticia de Olé duplicado: "${slug}" (${idExistente} y ${noticia.id}).`,
+      );
+    }
+
+    idsPorSlug.set(slug, noticia.id);
+  }
+}
+
 /** Devuelve el dataset validado, ordenado de más reciente a más antiguo. */
 export function getTodasNoticiasOle(): OleNews[] {
-  return ordenarNoticiasOle(validarNoticiasOle(datosOle));
+  const noticias = ordenarNoticiasOle(validarNoticiasOle(datosOle));
+  validarSlugsOleUnicos(noticias);
+  return noticias;
 }
 
 /** Devuelve las noticias validadas más recientes, limitadas para la UI. */
@@ -100,7 +124,19 @@ export function getNoticiasOle(limit = 10): OleNews[] {
  * Se deriva del identificador legible que Olé publica en su URL, no del título,
  * para que cambios editoriales en el titular no cambien el enlace de QSK.
  */
+function limitarLongitudSlug(slug: string): string {
+  if (slug.length <= MAX_OLE_SLUG_LENGTH) return slug;
+
+  // Prioriza el último separador entre palabras para no cortar una palabra.
+  const limite = slug.lastIndexOf("-", MAX_OLE_SLUG_LENGTH);
+  const slugCorto = slug.slice(0, limite > 0 ? limite : MAX_OLE_SLUG_LENGTH);
+
+  return slugCorto.replace(/[-_]+$/g, "");
+}
+
 export function getOleSlug(noticia: OleNews): string {
+  const fallback = noticia.id.toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+
   try {
     const segments = new URL(noticia.url).pathname.split("/").filter(Boolean);
     const lastSegment = segments
@@ -113,8 +149,8 @@ export function getOleSlug(noticia: OleNews): string {
       .replace(/[^a-z0-9_-]+/g, "-")
       .replace(/^-+|-+$/g, "");
 
-    return slug || noticia.id.toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+    return limitarLongitudSlug(slug || fallback);
   } catch {
-    return noticia.id.toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+    return limitarLongitudSlug(fallback);
   }
 }
