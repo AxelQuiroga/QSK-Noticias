@@ -4,6 +4,7 @@ import {
   getOleSlug,
   ordenarNoticiasOle,
   validarNoticiasOle,
+  validarSlugsOleUnicos,
   type OleNews,
 } from '../src/lib/ole';
 
@@ -128,6 +129,49 @@ describe('getOleSlug', () => {
 
   it('usa un fallback seguro si la URL no tiene un nombre de artículo reconocible', () => {
     expect(getOleSlug({ ...noticiaValida, url: 'https://www.ole.com.ar/' })).toBe('ole-123');
+  });
+
+  it('conserva los slugs existentes que no superan el límite', () => {
+    expect(getOleSlug(noticiaValida)).toBe('noticia-de-prueba');
+  });
+
+  it('recorta slugs excesivos en un separador y respeta el máximo de 120 caracteres', () => {
+    const slug = getOleSlug({
+      ...noticiaValida,
+      url: `https://www.ole.com.ar/${'noticia-larga-'.repeat(10)}noticia-final.html`,
+    });
+
+    expect(slug.length).toBeLessThanOrEqual(120);
+    expect(slug.endsWith('-')).toBe(false);
+    expect(slug.endsWith('_')).toBe(false);
+    expect(slug).toBe('noticia-larga-'.repeat(8) + 'noticia');
+  });
+
+  it('recorta la URL excepcional de la agenda deportiva 2027 del feed', () => {
+    const noticiaAgenda = getNoticiasOle(100).find((noticia) =>
+      noticia.title.startsWith('La agenda del 2027'),
+    );
+
+    expect(noticiaAgenda).toBeDefined();
+    expect(getOleSlug(noticiaAgenda!)).toBe(
+      'agenda-deportiva-2027-fixture-liga-profesional-2027-torneo-apertura-2027-torneo-clausura-2027-superclasico-2027-copa',
+    );
+  });
+});
+
+describe('validarSlugsOleUnicos', () => {
+  it('rechaza noticias distintas que quedan con el mismo slug tras el truncamiento', () => {
+    const prefijoLargo = 'agenda-deportiva-2027-fixture-liga-profesional-torneo-apertura-torneo-clausura-superclasico-copa-argentina-copa-libertadores';
+    const noticias = [
+      { ...noticiaValida, id: 'ole-124', url: `https://www.ole.com.ar/${prefijoLargo}-primera.html` },
+      { ...noticiaValida, id: 'ole-125', url: `https://www.ole.com.ar/${prefijoLargo}-segunda.html` },
+    ];
+
+    expect(() => validarSlugsOleUnicos(noticias)).toThrow(/Slug de noticia de Olé duplicado/);
+  });
+
+  it('acepta los slugs del feed actual', () => {
+    expect(() => validarSlugsOleUnicos(getNoticiasOle(100))).not.toThrow();
   });
 });
 
